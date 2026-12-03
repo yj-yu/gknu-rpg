@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "학교 이름이 바뀐 지 얼마 안 돼서 저도 모르게 옛 이름이 튀어나와요.", "en": "The name changed not long ago, so the old one still slips out of my mouth."},
+  {"t": "가을엔 은행나무가 노랗게 물들어요. 학교 나무라 그런지 더 당당해 보여요.", "en": "In autumn the ginkgo trees turn gold. Being the school tree, they look extra proud."},
+  {"t": "학교 색이 노랑과 파랑이래요. 가을 은행잎이랑 하늘 색 그대로죠.", "en": "The school colors are yellow and blue. Same as autumn ginkgo leaves and the sky."},
+  {"t": "탈춤축제 기간엔 시내가 북적여요. 수업 끝나고 구경 가는 사람 많아요.", "en": "During the mask dance festival downtown gets packed. Lots of us head over after class."},
+  {"t": "밤에 월영교 걸으면 다리 불빛이 강에 비쳐요. 시험 끝난 날 코스예요.", "en": "Walk Woryeonggyo Bridge at night and the lights shimmer on the river. That's my after-exam route."},
+  {"t": "낙동강이 시내를 감싸고 흘러요. 바람 부는 날엔 강바람이 캠퍼스까지 와요.", "en": "The Nakdonggang wraps around the city. On windy days the river breeze reaches campus."},
+  {"t": "학교 새가 학이래요. 저는 학처럼 우아하게 지각하려고 노력 중이에요.", "en": "The school bird is the crane. I'm trying to be late as gracefully as one."},
+  {"t": "옛 마스코트 이름이 아누와 아리래요. 둘이 짝이라 외우기 쉬워요.", "en": "The old mascots were called Anu and Ari. They come as a pair, so they're easy to remember."},
+  {"t": "안동은 아침 안개가 짙은 날이 있어요. 1교시 가는 길이 꿈속 같아요.", "en": "Andong gets thick morning fog some days. The walk to first period feels like a dream."},
+  {"t": "민속학이랑 유학 연구소가 있어서 그런지 수업에 옛이야기가 자주 나와요.", "en": "With institutes for folklore and Confucian studies here, old stories pop up a lot in class."},
+  {"t": "시험 기간엔 도서관 불이 늦게까지 켜져 있어요. 저도 그 불빛 중 하나예요.", "en": "During exams the library lights stay on late. I'm one of those lights."},
+  {"t": "교훈이 진리, 성실, 창조래요. 오늘은 성실 쪽만 겨우 챙겼어요.", "en": "The motto is Truth, Sincerity, Creativity. Today I barely managed sincerity."},
+  {"t": "정문 쪽 버스 시간은 외워 두는 게 좋아요. 놓치면 한참 기다려요.", "en": "Memorize the bus times near the main gate. Miss one and you'll wait a while."},
+  {"t": "여름엔 꽤 더운 편이에요. 그늘 찾아 건물 사이로 지그재그로 걸어요.", "en": "Summers get hot here. I zigzag between buildings chasing shade."}
+ ],
+ "near": [
+  {"rx": "^박물관$|박물관 야외", "t": "박물관 야외 전시장에 돌사자가 있어요. 밤에 보면 조금 무서워요.", "en": "There are stone lions in the museum's outdoor exhibit. A bit spooky at night."},
+  {"rx": "솔뫼문화관", "t": "솔뫼문화관에서 예전에 대학가요제가 전국에 생중계됐대요.", "en": "A national college song contest was once broadcast live from Solmoe Culture Hall."},
+  {"rx": "중앙도서관", "t": "중앙도서관 창가 자리는 경쟁이 치열해요. 은행잎 보이는 자리라서요.", "en": "Window seats at the Central Library are hotly contested. You can see the ginkgo from there."},
+  {"rx": "가람관|솔뫼관|솔빛관", "t": "기숙사 이름이 다 솔, 가람처럼 순우리말이에요. 부르기 좋아요.", "en": "The dorm names come from native Korean words like pine and river. Nice to say out loud."},
+  {"rx": "대학본관", "t": "대학본관이에요. 서류 낼 일 있으면 여기부터 찾으면 돼요.", "en": "That's the Main Administration Building. Start here if you have paperwork."},
+  {"rx": "학생회관", "t": "학생회관은 점심때 제일 붐벼요. 줄 서면서 친구 다 만나요.", "en": "The Student Center is busiest at lunch. You run into everyone in line."},
+  {"rx": "국제교류관", "t": "국제교류관 쪽에선 여러 나라 말이 섞여 들려요. 듣는 재미가 있어요.", "en": "Around the International Exchange Center you hear a mix of languages. Fun to listen to."}
+ ]
+}
