@@ -1,33 +1,32 @@
 {
- "_note": "임시: 공용 뼈대(경북대 대구캠퍼스) 지도 설정. 실제 캠퍼스로 맞출 때 name, origin, bbox, campus_way 를 바꾸고 fetch_osm.py, build_campus.py 를 다시 돌린다.",
  "school": "국립경국대학교",
  "school_en": "Gyeongkuk National University",
- "name": "경북대학교 대구캠퍼스",
- "name_en": "Kyungpook National University, Daegu campus",
+ "name": "국립경국대학교 안동캠퍼스",
+ "name_en": "Gyeongkuk National University, Andong campus",
  "origin": [
-  128.6104,
-  35.8905
+  128.7976,
+  36.5423
  ],
  "bbox": [
-  128.5999,
-  35.8815,
-  128.6208,
-  35.8994
+  128.788,
+  36.536,
+  128.8072,
+  36.549
  ],
  "tiles": [
   3,
   3
  ],
  "campus_relation": null,
- "campus_way": 224705986,
+ "campus_way": 792758132,
  "kinds": [
   [
    "dorm",
-   "생활관|기숙사|학사|BTL|dormitory"
+   "생활관|기숙사|가람관|솔뫼관|솔빛관|BTL|dormitory"
   ],
   [
    "food",
-   "식당|카페|cafeteria|restaurant|cafe|복지관"
+   "식당|카페|cafeteria|restaurant|cafe"
   ],
   [
    "library",
@@ -35,16 +34,305 @@
   ],
   [
    "club",
-   "학생회관|체육관|강당|문화관|스포츠|gym"
+   "학생회관|체육관|스포츠|문화관|강당|gym"
   ],
   [
    "admin",
-   "본부|본관|행정|admin"
+   "본관|본부|행정|admin"
   ],
   [
    "lab",
-   "연구|실험|센터|온실|institute|lab"
+   "연구|실험|센터|산학|실습|농장|institute|lab"
   ]
  ],
- "overrides": {}
+ "overrides": {
+  "중앙도서관": {
+   "n": "중앙도서관",
+   "en": "Central Library"
+  },
+  "국립경국대학교 중앙도서관": {
+   "n": "중앙도서관",
+   "en": "Central Library"
+  },
+  "고시원": {
+   "n": "고시원",
+   "en": "Exam Study Hall"
+  },
+  "국립경국대학교 고시원": {
+   "n": "고시원",
+   "en": "Exam Study Hall"
+  },
+  "국제교류관": {
+   "n": "국제교류관",
+   "en": "International Exchange Hall"
+  },
+  "국립경국대학교 국제교류관": {
+   "n": "국제교류관",
+   "en": "International Exchange Hall"
+  },
+  "인문학관": {
+   "n": "인문학관",
+   "en": "Humanities Hall"
+  },
+  "국립경국대학교 인문학관": {
+   "n": "인문학관",
+   "en": "Humanities Hall"
+  },
+  "사범학관": {
+   "n": "사범학관",
+   "en": "Education Hall"
+  },
+  "국립경국대학교 사범학관": {
+   "n": "사범학관",
+   "en": "Education Hall"
+  },
+  "자연,생명과학2호관": {
+   "n": "자연,생명과학2호관",
+   "en": "Natural and Life Sciences Hall 2"
+  },
+  "국립경국대학교 자연,생명과학2호관": {
+   "n": "자연,생명과학2호관",
+   "en": "Natural and Life Sciences Hall 2"
+  },
+  "대학본관": {
+   "n": "대학본관",
+   "en": "Main Administration Building"
+  },
+  "국립경국대학교 대학본관": {
+   "n": "대학본관",
+   "en": "Main Administration Building"
+  },
+  "학생회관": {
+   "n": "학생회관",
+   "en": "Student Union"
+  },
+  "국립경국대학교 학생회관": {
+   "n": "학생회관",
+   "en": "Student Union"
+  },
+  "교직원 식당": {
+   "n": "교직원 식당",
+   "en": "Staff Cafeteria"
+  },
+  "국립경국대학교 교직원 식당": {
+   "n": "교직원 식당",
+   "en": "Staff Cafeteria",
+   "fl": 2
+  },
+  "자연,생명과학1호관": {
+   "n": "자연,생명과학1호관",
+   "en": "Natural and Life Sciences Hall 1"
+  },
+  "국립경국대학교 자연,생명과학1호관": {
+   "n": "자연,생명과학1호관",
+   "en": "Natural and Life Sciences Hall 1"
+  },
+  "생활과학관": {
+   "n": "생활과학관",
+   "en": "Human Ecology Hall"
+  },
+  "국립경국대학교 생활과학관": {
+   "n": "생활과학관",
+   "en": "Human Ecology Hall"
+  },
+  "박물관": {
+   "n": "박물관",
+   "en": "University Museum"
+  },
+  "국립경국대학교 박물관": {
+   "n": "박물관",
+   "en": "University Museum"
+  },
+  "공학1호관": {
+   "n": "공학1호관",
+   "en": "Engineering Hall 1"
+  },
+  "국립경국대학교 공학1호관": {
+   "n": "공학1호관",
+   "en": "Engineering Hall 1"
+  },
+  "공학2호관": {
+   "n": "공학2호관",
+   "en": "Engineering Hall 2"
+  },
+  "국립경국대학교 공학2호관": {
+   "n": "공학2호관",
+   "en": "Engineering Hall 2"
+  },
+  "공학3호관": {
+   "n": "공학3호관",
+   "en": "Engineering Hall 3"
+  },
+  "국립경국대학교 공학3호관": {
+   "n": "공학3호관",
+   "en": "Engineering Hall 3"
+  },
+  "공동실습관": {
+   "n": "공동실습관",
+   "en": "Shared Practice Hall"
+  },
+  "국립경국대학교 공동실습관": {
+   "n": "공동실습관",
+   "en": "Shared Practice Hall"
+  },
+  "솔빛관(BTL기숙사)": {
+   "n": "솔빛관(BTL기숙사)",
+   "en": "Solbit Hall (dormitory)"
+  },
+  "국립경국대학교 솔빛관(BTL기숙사)": {
+   "n": "솔빛관(BTL기숙사)",
+   "en": "Solbit Hall (dormitory)"
+  },
+  "솔뫼문화관": {
+   "n": "솔뫼문화관",
+   "en": "Solmoe Culture Hall"
+  },
+  "국립경국대학교 솔뫼문화관": {
+   "n": "솔뫼문화관",
+   "en": "Solmoe Culture Hall"
+  },
+  "어학원": {
+   "n": "어학원",
+   "en": "Language Institute"
+  },
+  "국립경국대학교 어학원": {
+   "n": "어학원",
+   "en": "Language Institute"
+  },
+  "정보통신원": {
+   "n": "정보통신원",
+   "en": "IT Center"
+  },
+  "국립경국대학교 정보통신원": {
+   "n": "정보통신원",
+   "en": "IT Center"
+  },
+  "사회학관": {
+   "n": "사회학관",
+   "en": "Social Sciences Hall"
+  },
+  "국립경국대학교 사회학관": {
+   "n": "사회학관",
+   "en": "Social Sciences Hall"
+  },
+  "간호대학": {
+   "n": "간호대학",
+   "en": "College of Nursing"
+  },
+  "국립경국대학교 간호대학": {
+   "n": "간호대학",
+   "en": "College of Nursing"
+  },
+  "음악학관": {
+   "n": "음악학관",
+   "en": "Music Hall"
+  },
+  "국립경국대학교 음악학관": {
+   "n": "음악학관",
+   "en": "Music Hall"
+  },
+  "학군단": {
+   "n": "학군단",
+   "en": "ROTC Building"
+  },
+  "국립경국대학교 학군단": {
+   "n": "학군단",
+   "en": "ROTC Building"
+  },
+  "솔뫼관(남자기숙사)": {
+   "n": "솔뫼관(남자기숙사)",
+   "en": "Solmoe Hall (men's dormitory)"
+  },
+  "국립경국대학교 솔뫼관(남자기숙사)": {
+   "n": "솔뫼관(남자기숙사)",
+   "en": "Solmoe Hall (men's dormitory)"
+  },
+  "가람관(여자기숙사)": {
+   "n": "가람관(여자기숙사)",
+   "en": "Garam Hall (women's dormitory)"
+  },
+  "국립경국대학교 가람관(여자기숙사)": {
+   "n": "가람관(여자기숙사)",
+   "en": "Garam Hall (women's dormitory)"
+  },
+  "미술대학 야외 전시장": {
+   "n": "미술대학 야외 전시장",
+   "en": "Fine Arts Outdoor Gallery"
+  },
+  "국립경국대학교 미술대학 야외 전시장": {
+   "n": "미술대학 야외 전시장",
+   "en": "Fine Arts Outdoor Gallery",
+   "fl": 1
+  },
+  "체육관": {
+   "n": "체육관",
+   "en": "Gymnasium"
+  },
+  "국립경국대학교 체육관": {
+   "n": "체육관",
+   "en": "Gymnasium"
+  },
+  "미술학관": {
+   "n": "미술학관",
+   "en": "Fine Arts Hall"
+  },
+  "국립경국대학교 미술학관": {
+   "n": "미술학관",
+   "en": "Fine Arts Hall"
+  },
+  "박물관 야외전시실": {
+   "n": "박물관 야외전시실",
+   "en": "Museum Outdoor Exhibit"
+  },
+  "국립경국대학교 박물관 야외전시실": {
+   "n": "박물관 야외전시실",
+   "en": "Museum Outdoor Exhibit",
+   "fl": 1
+  },
+  "지역산학협력관": {
+   "n": "지역산학협력관",
+   "en": "Regional Industry Cooperation Hall"
+  },
+  "국립경국대학교 지역산학협력관": {
+   "n": "지역산학협력관",
+   "en": "Regional Industry Cooperation Hall"
+  },
+  "파워플랜트": {
+   "n": "파워플랜트",
+   "en": "Power Plant"
+  },
+  "국립경국대학교 파워플랜트": {
+   "n": "파워플랜트",
+   "en": "Power Plant"
+  },
+  "스마트농장": {
+   "n": "스마트농장",
+   "en": "Smart Farm"
+  },
+  "국립경국대학교 스마트농장": {
+   "n": "스마트농장",
+   "en": "Smart Farm"
+  },
+  "지역교육문화복합관": {
+   "n": "지역교육문화복합관",
+   "en": "Regional Education and Culture Complex"
+  },
+  "국립경국대학교 지역교육문화복합관": {
+   "n": "지역교육문화복합관",
+   "en": "Regional Education and Culture Complex"
+  },
+  "은곡서당": {
+   "n": "은곡서당",
+   "en": "Eungok Seodang",
+   "fl": 1
+  },
+  "국립경국대학교 은곡서당": {
+   "n": "은곡서당",
+   "en": "Eungok Seodang"
+  },
+  "경국대학교 간호대학": {
+   "n": "간호대학",
+   "en": "College of Nursing"
+  }
+ }
 }

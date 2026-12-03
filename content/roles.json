@@ -1,34 +1,61 @@
 {
- "note": "공용 뼈대 역할. 실제 캠퍼스 지도를 맞출 때 학교 명소와 건물 이름으로 바꾼다. 실존 인물 이름 금지.",
+ "note": "경국대 안동캠퍼스 역할과 명소. 좌표는 campus.json 기준 미터(OSM에서 뽑음). 실존 인물 이름 금지.",
  "spots": [
   {
    "id": "gate",
    "n": "정문",
    "r": 24,
-   "d": "학교로 들어서는 첫 문. 여기서부터 캠퍼스 여행이 시작된다.",
+   "d": "경동로에서 캠퍼스로 들어서는 문. 언덕 위로 건물들이 층층이 보인다.",
    "en": {
     "n": "Main Gate",
-    "d": "The first gate into school. The campus trip starts here."
+    "d": "The gate off Gyeongdong-ro. Buildings rise up the slope ahead."
    },
    "c": [
-    324,
-    588
+    -335,
+    272
    ]
   },
   {
-   "id": "pond",
-   "n": "캠퍼스 연못",
-   "r": 28,
-   "d": "캠퍼스 한가운데 물가. 벤치는 늘 누군가 차지하고 있다.",
+   "id": "plaza",
+   "n": "중앙광장",
+   "r": 30,
+   "d": "본관과 학생회관 사이 광장. 축제 날이면 부스가 줄지어 선다.",
    "en": {
-    "n": "Campus Pond",
-    "d": "Water in the middle of campus. Someone always has the benches."
+    "n": "Central Plaza",
+    "d": "The square between the main building and the Student Union. Booths line up here on festival days."
    },
    "c": [
-    150,
-    -60
-   ],
-   "area": "일청담"
+    0,
+    18
+   ]
+  },
+  {
+   "id": "seowon",
+   "n": "역동서원",
+   "r": 28,
+   "d": "1567년에 세운 안동 지역 첫 서원. 지금은 캠퍼스 안, 박물관 곁에 있다. 신발 벗고 마루에 앉으면 시간이 느려진다.",
+   "en": {
+    "n": "Yeokdong Seowon",
+    "d": "Founded in 1567, the first Confucian academy in the Andong area. Today it sits on campus near the museum. Sit on the wooden floor and time slows down."
+   },
+   "c": [
+    -17,
+    -148
+   ]
+  },
+  {
+   "id": "lawn",
+   "n": "잔디광장",
+   "r": 30,
+   "d": "도서관 옆 잔디밭. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "en": {
+    "n": "The Lawn",
+    "d": "The lawn beside the library. A good place for a short lie-down after lunch."
+   },
+   "c": [
+    -264,
+    166
+   ]
   },
   {
    "id": "field",
@@ -40,25 +67,29 @@
     "d": "On sports day, department flags line up along this field."
    },
    "c": [
-    0,
-    0
-   ],
-   "area": "대운동장 (Main Playground)"
+    -393,
+    110
+   ]
   },
   {
-   "id": "park",
-   "n": "잔디 광장",
+   "id": "hill",
+   "n": "뒷산 전망",
    "r": 30,
-   "d": "잔디밭과 나무 그늘. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "d": "캠퍼스 뒤 언덕. 송천동 지붕들과 그 너머 안동 시내가 내려다보인다.",
    "en": {
-    "n": "The Lawn",
-    "d": "Lawn and shade trees. A good place for a short lie-down after lunch."
+    "n": "Hilltop View",
+    "d": "The hill behind campus. You can see the roofs of Songcheon-dong and Andong beyond."
    },
    "c": [
     0,
-    0
+    -500
    ],
-   "area": "KNU 센트럴파크"
+   "peak": [
+    -400,
+    -740,
+    400,
+    -350
+   ]
   }
  ],
  "roles": [
@@ -66,49 +97,58 @@
    "id": "fresh",
    "icon": "🎒",
    "n": "새내기",
-   "d": "입학 첫 주. 경국대 캠퍼스를 익힌다.",
+   "d": "입학 첫 주. 경국대 안동캠퍼스를 익힌다.",
    "color": "#1a5fb4",
    "xp": 150,
    "en": {
     "n": "Freshman",
-    "d": "Your first week. Learn the GKNU campus."
+    "d": "Your first week. Learn the GKNU Andong campus."
    },
    "steps": [
     {
-     "spot": "gate",
      "t": "정문에서 출발하기",
-     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다. 시작부터 오르막이다.",
      "en": {
       "t": "Start at the Main Gate",
-      "say": "First week of school. Today you try walking without a map app."
-     }
+      "say": "First week of school. Today you try walking without a map app. It starts uphill."
+     },
+     "spot": "gate"
     },
     {
-     "b": "본관",
-     "t": "본관에서 학생증 받기(E)",
+     "t": "대학본관에서 학생증 받기(E)",
      "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
      "en": {
-      "t": "Pick up your student ID at the main building (E)",
+      "t": "Pick up your student ID at the Main Administration Building (E)",
       "say": "The line is long. The staff check each photo with a smile."
-     }
+     },
+     "b": "대학본관"
     },
     {
-     "spot": "pond",
-     "t": "캠퍼스 연못에서 잠깐 쉬기",
-     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "t": "중앙광장에서 동아리 전단 받기",
+     "say": "부스마다 사탕을 준다. 가방이 전단과 사탕으로 무거워진다.",
      "en": {
-      "t": "Take a break at the campus pond",
-      "say": "On a bench you flip through the club flyers you collected."
-     }
+      "t": "Collect club flyers at the Central Plaza",
+      "say": "Every booth hands out candy. Your bag gets heavy with flyers and sweets."
+     },
+     "spot": "plaza"
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 동기 만나기",
+     "t": "중앙도서관에서 열람증 만들기(E)",
+     "say": "창가 자리를 하나 점찍어 둔다. 시험 기간에 여기 앉을 수 있을까.",
+     "en": {
+      "t": "Get a reading-room pass at the Central Library (E)",
+      "say": "You pick out a window seat. Will it be free in exam season?"
+     },
+     "b": "중앙도서관"
+    },
+    {
+     "t": "잔디광장에서 동기 만나기",
      "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
      "en": {
-      "t": "Meet classmates on the lawn",
+      "t": "Meet classmates on the Lawn",
       "say": "New faces, same classes. You trade names."
-     }
+     },
+     "spot": "lawn"
     }
    ]
   },
@@ -117,39 +157,48 @@
    "icon": "🔬",
    "n": "대학원생",
    "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
-   "color": "#5b3f8c",
-   "xp": 160,
+   "color": "#6b3fa0",
+   "xp": 150,
    "en": {
     "n": "Grad Student",
     "d": "Thesis deadline week. Back and forth between lab and library."
    },
    "steps": [
     {
-     "spot": "gate",
      "t": "정문에서 출근하기",
-     "say": "밤새 돌린 실험이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
+     "say": "밤새 돌린 실험이 끝났다는 알림이 왔다. 언덕길을 오르는 발걸음이 빨라진다.",
      "en": {
-      "t": "Commute in through the main gate",
-      "say": "A notification says the overnight run finished. You walk faster."
-     }
+      "t": "Commute in through the Main Gate",
+      "say": "A notification says the overnight run finished. You climb the slope faster."
+     },
+     "spot": "gate"
     },
     {
-     "b": "본관",
-     "t": "본관에서 연구비 서류 내기(E)",
-     "say": "서류 한 장에 도장 세 개. 담당 선생님이 빠진 칸을 짚어 준다.",
+     "t": "자연생명과학관에서 결과 확인(E)",
+     "say": "그래프가 예상과 반쯤 맞는다. 반이면 충분히 논문 한 절이다.",
      "en": {
-      "t": "Hand in grant paperwork at the main building (E)",
-      "say": "Three stamps on one form. The officer points out the blank you missed."
-     }
+      "t": "Check results in the Natural and Life Sciences Hall (E)",
+      "say": "The plot half matches your guess. Half is enough for a section."
+     },
+     "b": "자연,생명과학1호관"
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 머리 식히기",
-     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "t": "중앙도서관에서 참고문헌 찾기(E)",
+     "say": "찾던 논문이 서고 맨 아래 칸에 있다. 사서 선생님이 위치를 정확히 짚어 준다.",
      "en": {
-      "t": "Clear your head on the lawn",
-      "say": "Some fresh air, and a lead on the stuck problem comes to you."
-     }
+      "t": "Find references at the Central Library (E)",
+      "say": "The paper is on the bottom shelf. The librarian points to the exact spot."
+     },
+     "b": "중앙도서관"
+    },
+    {
+     "t": "역동서원 마루에서 머리 식히기",
+     "say": "450년 넘게 공부하던 자리다. 마감은 그때도 있었겠지.",
+     "en": {
+      "t": "Clear your head on the Yeokdong Seowon floor",
+      "say": "People have studied here for over 450 years. They had deadlines too, probably."
+     },
+     "spot": "seowon"
     }
    ]
   },
@@ -157,81 +206,99 @@
    "id": "staff",
    "icon": "🗂️",
    "n": "교직원",
-   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
-   "color": "#2f6f4f",
+   "d": "축제 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2e7d32",
    "xp": 150,
    "en": {
-    "n": "University Staff",
-    "d": "Event day. You keep the school running from behind the scenes."
+    "n": "Staff",
+    "d": "Festival day. Keeping the school running where nobody looks."
    },
    "steps": [
     {
-     "b": "본관",
-     "t": "본관에서 행사 준비 회의(E)",
+     "t": "대학본관에서 축제 준비 회의(E)",
      "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
      "en": {
-      "t": "Event prep meeting at the main building (E)",
+      "t": "Festival prep meeting at the Main Administration Building (E)",
       "say": "Seating, signs, even a rain plan. The minutes are on page three."
-     }
+     },
+     "b": "대학본관"
     },
     {
-     "spot": "gate",
      "t": "정문 안내판 확인",
      "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
      "en": {
       "t": "Check the signs at the Main Gate",
       "say": "You fix one arrow so visitors won't get lost."
-     }
+     },
+     "spot": "gate"
     },
     {
-     "spot": "field",
+     "t": "중앙광장 부스 점검",
+     "say": "전기선, 소화기, 천막 끈. 하나씩 확인하고 체크 표시를 한다.",
+     "en": {
+      "t": "Check the booths at the Central Plaza",
+      "say": "Power cables, extinguishers, tent ropes. One check mark at a time."
+     },
+     "spot": "plaza"
+    },
+    {
      "t": "대운동장 무대 점검",
      "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
      "en": {
-      "t": "Check the stage at the main field",
+      "t": "Check the stage at the Main Field",
       "say": "Mic check, one, two. The event ended without a hitch. Making it hitch-free was the real job."
-     }
+     },
+     "spot": "field"
     }
    ]
   },
   {
    "id": "walker",
-   "icon": "👟",
+   "icon": "🥾",
    "n": "저녁 산책객",
-   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
-   "color": "#c0562b",
-   "xp": 140,
+   "d": "송천동 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#b5651d",
+   "xp": 150,
    "en": {
     "n": "Evening Walker",
-    "d": "A neighbor who loops the campus every evening."
+    "d": "A Songcheon-dong local who loops the campus every evening."
    },
    "steps": [
     {
-     "spot": "gate",
      "t": "정문으로 들어서기",
      "say": "퇴근길에 운동화를 갈아 신고 캠퍼스로 들어선다.",
      "en": {
-      "t": "Enter through the main gate",
-      "say": "On the way home from work you switch to sneakers and walk in."
-     }
+      "t": "Enter through the Main Gate",
+      "say": "On the way home you switch to sneakers and walk in."
+     },
+     "spot": "gate"
     },
     {
-     "spot": "pond",
-     "t": "캠퍼스 연못 한 바퀴",
-     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "t": "역동서원 둘러보기",
+     "say": "기와지붕 위로 노을이 진다. 박물관 야외 전시 석물들이 그림자를 길게 늘인다.",
      "en": {
-      "t": "One lap of the campus pond",
-      "say": "Streetlights shimmer on the water."
-     }
+      "t": "Visit Yeokdong Seowon",
+      "say": "Sunset over the tiled roofs. The stone pieces in the museum yard cast long shadows."
+     },
+     "spot": "seowon"
     },
     {
-     "spot": "field",
+     "t": "뒷산 전망 보기",
+     "say": "숨이 차오를 즈음 안동 시내 불빛이 하나둘 켜진다.",
+     "en": {
+      "t": "Take in the hilltop view",
+      "say": "Just as you run out of breath, the lights of Andong come on one by one."
+     },
+     "spot": "hill"
+    },
+    {
      "t": "대운동장에서 마무리 걷기",
      "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
      "en": {
-      "t": "Finish with a walk at the main field",
+      "t": "Finish with a walk at the Main Field",
       "say": "The sun sets over the track. Another ten thousand steps."
-     }
+     },
+     "spot": "field"
     }
    ]
   }
