@@ -227,3 +227,14 @@ window.SCHOOL.landmarks = [
  {"id": "seowon", "kind": "gate", "style": "hanok", "at": [-16.8, -148], "name": ["역동서원", "Yeokdong Seowon"], "plate": ["易東書院", "YEOKDONG SEOWON"], "about": ["고려 말 학자 우탁을 기리는 서원. 캠퍼스 안으로 옮겨 와 지금도 남아 있어요.", "A Confucian academy honoring the late-Goryeo scholar U Tak, relocated onto the campus."], "w": 8, "h": 4, "rot": 0},
  {"id": "mascot", "kind": "animal", "at": [-300, 250]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): 정류장 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리]. 실제 교내 순환버스 노선은 공개 자료에서 확인되지 않아 게임용으로 고른 자리 */
+window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"], loop: "east", stops: [
+    ["gate", "정문 쪽", "Main Gate side", null, [-150, 140], 3.5],
+    ["hq", "대학본관", "Main Administration Building", "대학본관", null, 3.5],
+    ["union", "학생회관", "Student Union", "학생회관", null, 3.5],
+    ["eng", "공학1호관", "Engineering Hall 1", "공학1호관", null, 3.5],
+    ["dorm", "솔빛관", "Solbit Residence Hall", "솔빛관(BTL기숙사)", null, 3.5],
+    ["sci", "자연,생명과학2호관", "Natural and Life Sciences Hall 2", "자연,생명과학2호관", null, 3.5],
+    ["hum", "인문학관", "Humanities Hall", "인문학관", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
