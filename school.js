@@ -238,3 +238,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
     ["sci", "자연,생명과학2호관", "Natural and Life Sciences Hall 2", "자연,생명과학2호관", null, 3.5],
     ["hum", "인문학관", "Humanities Hall", "인문학관", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["안동찜닭", "Andong braised chicken", "🍗", 1.16, 150], ["헛제삿밥", "Andong bibimbap with soy sauce", "🥗", 1.14, 160]];
