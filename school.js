@@ -153,6 +153,26 @@ window.SCHOOL = {
    "rx": "^박물관",
    "goal": 2,
    "xp": 80
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 3곳 들여다보기",
+    "Peek into 3 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 3곳",
+    "3 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 3,
+   "xp": 75
   }
  ],
  "testBuilding": "대학본관"
