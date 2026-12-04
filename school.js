@@ -240,5 +240,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["안동찜닭", "Andong braised chicken", "🍗", 1.16, 150], ["헛제삿밥", "Andong bibimbap with soy sauce", "🥗", 1.14, 160]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 나무위키 안동캠퍼스 문서에 솔뫼관 1989~1995년, 가람관 2003년 완공, 솔빛관은 BTL 기숙사라고 나옴. 강의동 외벽 재료를 적은 공개 자료는 찾지 못해 섞기는 기본값에 가깝게 둠
-window.SCHOOL.facades = { mix: { brick: .45, ribbon: .4, stone: .1, glass: .05 }, names: [["기숙사|솔빛관|솔뫼관|가람관", "dorm"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 나무위키 안동캠퍼스 문서에 솔뫼관 1989~1995년, 가람관 2003년 완공, 솔빛관은 BTL 기숙사라고 나옴. 강의동 외벽 재료를 적은 공개 자료는 찾지 못해 섞기는 기본값에 가깝게 둠 로드뷰(2026-12-04): 공학관 둘레는 흰 칠 콘크리트 7층에 펀치 창, 남색 칠 세로 띠와 아래층.
+window.SCHOOL.facades = { mix: {ribbon:.55, brick:.25, stone:.1, glass:.1}, names: [["기숙사|솔빛관|솔뫼관|가람관", "dorm"]], tint: {ribbon:"#f2f3f2"} };
