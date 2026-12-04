@@ -372,5 +372,136 @@
     "d": "A droplet glinting outside Garam Hall, named with the native word for river."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "seowonwalker",
+   "icon": "📜",
+   "n": "서원 마루 산책 어르신",
+   "role": "아침마다 역동서원 둘레를 걷는 동네 주민",
+   "at": {
+    "spot": "seowon"
+   },
+   "trail": "seowon",
+   "find": "brush",
+   "lines": [
+    "이 서원이 1567년에 섰지요. 안동에서 제일 먼저 생긴 서원이에요.",
+    "옛 학교 옆에 새 학교가 들어왔으니, 이웃도 이런 이웃이 없어요.",
+    "마루에 붓 한 자루가 놓여 있던데, 주워 가도 서원이 서운해하진 않을 거요.",
+    "박물관까지 천천히 걸어 봐요. 사백 년 넘는 길이 금방이에요."
+   ],
+   "en": {
+    "n": "Seowon morning walker",
+    "role": "A neighbor who walks around Yeokdong Seowon every morning",
+    "lines": [
+     "This seowon went up in 1567. It was the first one in the Andong area.",
+     "An old school with a new school next door. You won't find better neighbors.",
+     "There's a brush lying on the floor. Take it, the seowon won't mind.",
+     "Walk on to the museum, slowly. Four hundred years goes by quicker than you'd think."
+    ]
+   }
+  },
+  {
+   "id": "anusuit",
+   "icon": "🎭",
+   "n": "아누 인형탈 응원단",
+   "role": "옛 마스코트 아누 탈을 쓰고 행사를 돕는 응원단원",
+   "at": {
+    "spot": "plaza"
+   },
+   "trail": "anuari",
+   "find": "anusticker",
+   "lines": [
+    "안녕! 나는 아누야. 짝꿍 아리는 오늘 탈 세탁하는 날이라 나만 나왔어.",
+    "탈춤축제 때 월영교에서 우리 둘 찾는 숨바꼭질도 했었다? 꽤 잘 숨었지.",
+    "광장 어딘가에 우리 둘이 나란히 웃는 스티커가 떨어져 있어. 찾으면 너 가져."
+   ],
+   "en": {
+    "n": "Anu mascot cheerleader",
+    "role": "A cheer squad member who wears the old mascot Anu suit at events",
+    "lines": [
+     "Hi! I'm Anu. My partner Ari's suit is in the wash today, so it's just me.",
+     "During the Mask Dance Festival we played hide and seek at Woryeonggyo. We hid pretty well, too.",
+     "There's a sticker of the two of us smiling somewhere on this plaza. Find it and it's yours."
+    ]
+   }
+  },
+  {
+   "id": "festcrew",
+   "icon": "🎪",
+   "n": "대동제 무대 설치 선배",
+   "role": "축제 전날 밤까지 운동장에 남는 학생회 선배",
+   "at": {
+    "area": "^대운동장$",
+    "spot": "field"
+   },
+   "find": "oasis",
+   "lines": [
+    "어, 새내기? 무대 설치 중이니까 케이블만 밟지 마.",
+    "대동제가 원래 10월이었는데 2024년부터 5월로 옮겼어. 1학기부터 같이 놀자는 거지.",
+    "그해 부제가 '오아시스'였는데 운동장이 절반 넘게 찼다니까.",
+    "그때 입장 팔찌 하나가 아직 어디 굴러다닌대. 보이면 챙겨."
+   ],
+   "en": {
+    "n": "Festival stage crew senior",
+    "role": "A student council senior who stays on the field until the night before the festival",
+    "lines": [
+     "Oh, a freshman? We're setting up the stage, so just don't step on the cables.",
+     "Daedongje used to be in October, but since 2024 it's in May. So you can join the fun from first semester.",
+     "That year's theme was 'Oasis', and the crowd filled more than half the field.",
+     "One of those entry wristbands is still lying around somewhere. Grab it if you see it."
+    ]
+   }
+  },
+  {
+   "id": "lunchrookie",
+   "icon": "🍚",
+   "n": "학생회관 점심 새내기",
+   "role": "점심 메뉴 고르는 데 십 분 넘게 쓰는 1학년",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "lines": [
+    "저 지금 메뉴판 앞에서 오늘 가장 큰 고민 중이에요.",
+    "점심때 여기가 캠퍼스에서 제일 붐벼요. 조금만 늦어도 줄이 문밖까지 가요.",
+    "축제 앞두고는 학과 주점 메뉴판 회의까지 여기서 해서, 메뉴 고민이 두 배예요."
+   ],
+   "en": {
+    "n": "Student Center lunch freshman",
+    "role": "A first-year who spends ten minutes picking lunch",
+    "lines": [
+     "I'm in front of the menu board facing today's biggest decision.",
+     "At lunchtime this is the busiest spot on campus. Come a bit late and the line goes out the door.",
+     "Before the festival, departments plan their pub menus here too, so it's double the menu stress."
+    ]
+   }
+  },
+  {
+   "id": "hillwalker",
+   "icon": "🪶",
+   "n": "뒷산 전망 대학원생",
+   "role": "실험이 안 풀리면 뒷언덕에 오르는 대학원생",
+   "at": {
+    "spot": "hill"
+   },
+   "trail": "ginkgo",
+   "find": "crane",
+   "lines": [
+    "여기 오르면 송천동 지붕이랑 안동 시내가 한눈에 보여요.",
+    "학교 새가 학이라서, 가끔 여기서 한쪽 다리로 서 보는 사람이 있어요. 저도 해 봤고요.",
+    "근처에 하얀 깃털 하나가 떨어져 있더라고요. 줍고 나면 허리가 좀 펴질 거예요.",
+    "가을에 내려가는 길엔 은행잎이 노랗게 깔려요. 학교 색이 노랑과 파랑이거든요."
+   ],
+   "en": {
+    "n": "Hilltop grad student",
+    "role": "A grad student who climbs the back hill when experiments go wrong",
+    "lines": [
+     "From up here you can see the rooftops of Songcheon-dong and downtown Andong.",
+     "The school bird is the crane, so people sometimes stand on one leg up here. I've tried it too.",
+     "There's a white feather lying nearby. Pick it up and your posture might straighten.",
+     "In autumn the path down is covered in yellow ginkgo leaves. The school colors are yellow and blue."
+    ]
+   }
+  }
  ]
 }
