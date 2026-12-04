@@ -29,3 +29,10 @@
 | 머리카락 미투리와 부부의 한글 편지(대표 유물, 해외 방송 소개), 석사자 1985년 경북 문화재자료, 2006년 도서관 신축 | 한국민족문화대백과 「국립경국대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069388 |
 | 2024년 대동제 5월로 옮긴 이유, 부제 '오아시스', 대운동장 | 경국대 학보 http://news.gknu.ac.kr/news/articleView.html?idxno=1455 |
 - 동아리: https://www.gknu.ac.kr/main/html.do?menu_idx=188
+
+## 창작 학술제 이야기 길 (2026-12-04)
+- `folkfieldnotes`, `folkrecordcard`, `folkfestivalstudent`: 가상의 전시 준비, 등장인물과 기록 카드는 창작이다. 실제 유물 접촉이나 건물 출입은 필요하지 않다.
+- 민속학연구소의 안동 및 경북 공동체문화 연구: https://folkin.gknu.ac.kr/intro/introduce
+- 2026년 11월 28일 제10회 학술제 개최 공고(문화콘텐츠 공모 포함): https://folklore.gknu.ac.kr/module/bbs/view.php?bdno=221&mid=%2Fcollege%2Fcollege_notice&rdno=173519
+- 탈춤의 2022년 유네스코 등재와 관객 참여: https://ich.unesco.org/en/RL/talchum-mask-dance-drama-in-the-republic-of-korea-01742
+- 건물 위치와 연구소 안내: https://www.gknu.ac.kr/main/module/campus/index.do?gubun=andong&menu_idx=626

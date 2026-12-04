@@ -224,6 +224,80 @@
     "n": "Ginkgo Yellow, Sky Blue",
     "intro": "The school tree is the ginkgo and the colors are yellow and blue. In autumn, campus turns school colors all on its own. Walk the spots made for resting."
    }
+  },
+  {
+   "id": "folkfieldnotes",
+   "icon": "📓",
+   "n": "안동의 이야기, 내일의 기록",
+   "intro": "창작 학술제 준비 이야기. 경국대 민속학연구소는 안동과 경북의 공동체문화와 민속을 연구한다. 가상의 학생 전시를 위해 네 곳을 걸으며 모두가 읽을 수 있는 기록 카드를 만들어 보자.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^인문학관$"
+     },
+     "n": "인문학관",
+     "t": "민속학연구소의 실제 연구 주제에서 출발한다. 가상의 조사 노트에 공개 자료로 확인한 사실과 나의 해석을 따로 적었다. 첫 번째 카드 완성!",
+     "en": {
+      "n": "Humanities Hall",
+      "t": "Start with the real Folklore Institute's research themes. In your fictional field notebook, separate facts verified in public sources from your interpretation. First card complete!"
+     }
+    },
+    {
+     "at": {
+      "near": "^박물관$"
+     },
+     "n": "박물관",
+     "t": "전시 설명을 만드는 연습이다. 모형 탈의 이름표에 재료와 쓰임을 적되, 확인하지 못한 내용은 빈칸으로 남긴다. 실제 유물에는 손대지 않는다.",
+     "en": {
+      "n": "University Museum",
+      "t": "Practice writing an exhibit label for an imaginary mask replica. Record its material and purpose, leaving unknown details blank. Leave real artifacts untouched."
+     }
+    },
+    {
+     "at": {
+      "near": "^솔뫼문화관$"
+     },
+     "n": "솔뫼문화관",
+     "t": "한국의 탈춤은 2022년 유네스코 인류무형문화유산 대표목록에 올랐다. 관객도 공연에 함께 참여한다. 가상 공연 안내 카드에 관객의 역할을 쉬운 말로 담았다.",
+     "en": {
+      "n": "Solmoe Culture Hall",
+      "t": "Korean talchum joined UNESCO's Representative List of intangible cultural heritage in 2022. The audience takes part in the performance too. Explain that role in plain language on your fictional program card."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "네 장의 기록 카드를 한 묶음으로 완성했다. 출처를 적고, 창작 부분을 표시하고, 처음 읽는 사람도 이해할 수 있도록 문장을 다듬었다. 가상의 학생 전시 준비 완료!",
+     "en": {
+      "n": "Central Library",
+      "t": "Combine your four cards into one set. Credit the sources, mark invented parts, and revise the text for first-time readers. Your fictional student exhibit is ready!"
+     }
+    }
+   ],
+   "quiz": {
+    "q": "확인되지 않은 민속 이야기의 세부 내용은 어떻게 기록할까요?",
+    "o": [
+     "사실처럼 단정한다",
+     "확인되지 않았다고 표시한다",
+     "실존 인물의 이름을 만들어 넣는다"
+    ],
+    "a": 1,
+    "en": {
+     "q": "How should you record an unverified detail of a folk story?",
+     "o": [
+      "Present it as fact",
+      "Mark it as unverified",
+      "Invent a real person's name"
+     ]
+    }
+   },
+   "en": {
+    "n": "Andong Stories, Tomorrow's Records",
+    "intro": "A fictional student festival project. Gyeongkuk's Folklore Institute studies folklore and community culture in Andong and Gyeongbuk. Walk to four places and prepare readable record cards for an imaginary exhibit."
+   }
   }
  ],
  "finds": [
@@ -393,6 +467,21 @@
     "h": "Outside the dorm whose name is a native word for river"
    },
    "h": "강을 뜻하는 순우리말 기숙사 앞"
+  },
+  {
+   "id": "folkrecordcard",
+   "icon": "🗂️",
+   "n": "민속 기록 카드",
+   "d": "출처와 창작을 구분해 적는 게임 속 가상 기록 카드. 실제 유물이나 기록물이 아니다.",
+   "at": {
+    "near": "^인문학관$"
+   },
+   "h": "민속학연구소가 있는 인문학관 바깥",
+   "en": {
+    "n": "Folklore record card",
+    "d": "A fictional game card for separating sources from invented material. Not a real artifact or archival record.",
+    "h": "Outside Humanities Hall, home of the Folklore Institute"
+   }
   }
  ],
  "folks": [
@@ -530,6 +619,39 @@
     "after": ["Did you make it up to the view? Near sunset, the sky over the Nakdonggang turns red first.", "The school colors are yellow and blue. Stand here on an autumn afternoon and the ginkgo leaves and sky show you both."]
    },
    "after": ["전망까지 다녀왔어요? 해 질 무렵엔 낙동강 쪽 하늘이 먼저 붉어져요.", "학교 색이 노랑이랑 파랑이잖아요. 가을 오후 여기 서면 은행잎이랑 하늘로 그 두 색이 다 보여요."]
+  },
+  {
+   "id": "folkfestivalstudent",
+   "icon": "📓",
+   "n": "민속 기록 동아리 학생",
+   "role": "가상의 학술제 전시를 준비하는 창작 NPC",
+   "at": {
+    "near": "^인문학관$"
+   },
+   "trail": "folkfieldnotes",
+   "find": "folkrecordcard",
+   "lines": [
+    "안동에는 기록할 이야기가 참 많아요. 이번에는 공개 자료만 가지고 작은 전시를 만들어 보려고요.",
+    "사실과 상상은 다른 칸에 적으면 돼요. 모르는 내용은 모른다고 적어도 괜찮아요.",
+    "박물관과 문화관을 거쳐 도서관에서 카드를 완성해 봐요. 서두를 필요 없어요."
+   ],
+   "after": [
+    "카드가 완성됐네요! 다음 방문객도 출처를 찾아볼 수 있겠어요.",
+    "이제 누구나 자기 속도로 이야기를 읽을 수 있겠네요."
+   ],
+   "en": {
+    "n": "Folklore record club student",
+    "role": "Fictional NPC preparing an imaginary student exhibit",
+    "lines": [
+     "Andong has so many stories to record. This time I want to make a small exhibit using only public sources.",
+     "Keep facts and imagination in separate boxes. It is fine to say you don't know something.",
+     "Walk by the museum and culture hall, then finish the cards at the library. There's no rush."
+    ],
+    "after": [
+     "Your cards are ready! The next visitor can look up the sources too.",
+     "Now everyone can read the stories at their own pace."
+    ]
+   }
   }
  ],
  "clubs": [
