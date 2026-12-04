@@ -1,0 +1,376 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "seowon",
+   "icon": "📜",
+   "n": "서원과 박물관, 400년 산책",
+   "intro": "이 캠퍼스 안에는 1567년에 세운 서원이 있고, 박물관에는 1만 2천 점 넘는 유물이 산다. 옛 학교와 지금 학교가 한 울타리 안에 사는 길을 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "spot": "seowon"
+     },
+     "n": "역동서원",
+     "t": "1567년에 세운 안동 지역 첫 서원. 450년 넘은 옛 학교가 지금은 대학 캠퍼스 안에 있으니, 옛 학교와 새 학교가 이웃이 된 셈이다.",
+     "en": {
+      "n": "Yeokdong Seowon",
+      "t": "Built in 1567, the first Confucian academy in the Andong area. A school more than 450 years old now sits inside a university campus, making the old school and the new one neighbors."
+     }
+    },
+    {
+     "at": {
+      "near": "^박물관$"
+     },
+     "n": "박물관",
+     "t": "안동대 개교와 함께 1979년에 문을 열었다. 남편이 낫기를 빌며 아내가 자기 머리카락으로 삼은 미투리와 부부가 주고받은 한글 편지가 이곳의 대표 유물이다. 외국 방송에도 소개됐다.",
+     "en": {
+      "n": "University Museum",
+      "t": "It opened in 1979 along with the university. Its best known pieces are a pair of sandals a wife wove from her own hair, praying for her husband to recover, and a letter in Hangeul between the couple. Foreign broadcasters have featured them too."
+     }
+    },
+    {
+     "at": {
+      "near": "^박물관 야외전시실$"
+     },
+     "n": "야외 전시장 돌사자",
+     "t": "박물관 앞 잔디밭에 안동 석사자가 석물 40여 점과 함께 앉아 있다. 1985년 경상북도 문화재자료가 됐다. 낮엔 늠름하고 밤엔 조금 무섭다는 평이 많다.",
+     "en": {
+      "n": "Stone lion in the outdoor exhibit",
+      "t": "On the lawn in front of the museum, the Andong stone lion sits among about 40 stone relics. It became a Gyeongbuk cultural heritage material in 1985. Majestic by day, a little spooky by night, people say."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본관$"
+     },
+     "n": "대학본관",
+     "t": "1947년 안동사범학교로 시작한 학교는 2025년 경북도립대와 합쳐 국립경국대학교가 됐다. 국립대와 공립대가 하나 된 첫 사례다. 교가는 가락을 그대로 두고 학교 이름만 바꿔 부른다.",
+     "en": {
+      "n": "Main Administration Building",
+      "t": "Starting as Andong Normal School in 1947, it merged with Gyeongbuk Provincial College in 2025 to become Gyeongkuk National University, the first merger of a national and a public university. The school song kept its tune and only swapped the name."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "박물관의 미투리는 무엇으로 삼았을까요?",
+    "o": [
+     "볏짚",
+     "사람 머리카락",
+     "삼베실"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What were the museum's famous sandals woven from?",
+     "o": [
+      "Rice straw",
+      "Human hair",
+      "Hemp thread"
+     ]
+    }
+   },
+   "en": {
+    "n": "Seowon and Museum, a 400 Year Walk",
+    "intro": "This campus holds a Confucian academy founded in 1567, and its museum is home to over 12,000 artifacts. Walk the path where an old school and a new one share one fence."
+   }
+  },
+  {
+   "id": "anuari",
+   "icon": "🎭",
+   "n": "아누와 아리의 축제 길",
+   "intro": "안동대 시절 마스코트 아누와 아리는 탈춤축제 때 월영교에서 숨바꼭질 행사를 벌이기도 했다. 이 캠퍼스의 큰 무대들을 둘처럼 짝지어 돌아보자.",
+   "xp": 75,
+   "steps": [
+    {
+     "at": {
+      "spot": "plaza"
+     },
+     "n": "중앙광장",
+     "t": "본관과 학생회관 사이 광장. 축제 날이면 낮부터 부스 천막이 줄을 선다.",
+     "en": {
+      "n": "Central Plaza",
+      "t": "The square between the main building and the Student Union. On festival days, booth tents line up from noon."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "점심때 제일 붐비는 곳. 대동제를 앞두고는 학과별 주점 메뉴판 회의가 여기서 길어진다.",
+     "en": {
+      "n": "Student Union",
+      "t": "The busiest spot at lunch. Before the festival, department pub menu meetings run long in here."
+     }
+    },
+    {
+     "at": {
+      "area": "^대운동장$",
+      "poi": "^대운동장$",
+      "spot": "field"
+     },
+     "n": "대운동장",
+     "t": "대동제는 원래 10월이었는데 2024년부터 5월로 옮겼다. 새내기가 1학기부터 학교 행사에 빠져 보라는 뜻이다. 그해 부제는 '오아시스'였고 공연 날엔 운동장 절반 넘게 찼다.",
+     "en": {
+      "n": "Main Field",
+      "t": "The festival used to be in October, but since 2024 it moved to May so freshmen can get hooked on campus life from the first term. That year's theme was 'Oasis', and on concert night more than half the field filled up."
+     }
+    },
+    {
+     "at": {
+      "near": "^솔뫼문화관$"
+     },
+     "n": "솔뫼문화관",
+     "t": "2011년 MBC 대학가요제가 이 무대에서 열려 전국에 생중계됐다. 이 객석에서 박수 치던 사람들이 그날 텔레비전에 나왔다.",
+     "en": {
+      "n": "Solmoe Culture Hall",
+      "t": "In 2011 the MBC University Song Festival was held on this stage and broadcast live nationwide. People clapping in these seats ended up on TV that night."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2024년부터 대동제는 언제 열릴까요?",
+    "o": [
+     "3월",
+     "5월",
+     "10월"
+    ],
+    "a": 1,
+    "en": {
+     "q": "Since 2024, when is the Daedongje festival held?",
+     "o": [
+      "March",
+      "May",
+      "October"
+     ]
+    }
+   },
+   "en": {
+    "n": "Anu and Ari's Festival Path",
+    "intro": "Anu and Ari, mascots from the Andong National University days, once ran a hide and seek event on Woryeonggyo Bridge during the mask dance festival. Tour this campus's big stages in pairs, like them."
+   }
+  },
+  {
+   "id": "ginkgo",
+   "icon": "🍂",
+   "n": "은행잎 노랑, 하늘 파랑",
+   "intro": "학교 나무는 은행나무, 학교 색은 노랑과 파랑이다. 가을이면 캠퍼스가 학교 색으로 저절로 물든다. 쉬어 가기 좋은 곳을 따라 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "spot": "lawn"
+     },
+     "n": "잔디광장",
+     "t": "도서관 옆 잔디밭. 점심 먹고 잠깐 누우면 위로는 파란 하늘, 옆으로는 노란 은행잎이다. 학교 색 체험 끝.",
+     "en": {
+      "n": "The Lawn",
+      "t": "The lawn by the library. Lie down after lunch and you get blue sky above, yellow ginkgo leaves beside you. School colors, experienced."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "2006년에 새로 지은 도서관. 창가 자리는 은행잎이 내려다보여서 시험 기간마다 경쟁이 붙는다.",
+     "en": {
+      "n": "Central Library",
+      "t": "Built new in 2006. Window seats overlook the ginkgo trees, so every exam season there's a race for them."
+     }
+    },
+    {
+     "at": {
+      "near": "^가람관"
+     },
+     "n": "가람관",
+     "t": "2004년 문을 연 기숙사. 가람은 강을 뜻하는 순우리말이다. 솔뫼, 솔빛처럼 이 캠퍼스 기숙사 이름은 부르기가 참 좋다.",
+     "en": {
+      "n": "Garam Hall",
+      "t": "A dormitory opened in 2004. Garam is a native Korean word for river. Along with Solmoe and Solbit, the dorm names here are lovely to say."
+     }
+    },
+    {
+     "at": {
+      "spot": "hill"
+     },
+     "n": "뒷산 전망",
+     "t": "캠퍼스 뒤 언덕에 오르면 송천동 지붕과 안동 시내가 내려다보인다. 학교 새가 학이니, 여기서 학처럼 한쪽 다리로 서 보는 사람이 가끔 있다.",
+     "en": {
+      "n": "Hilltop View",
+      "t": "Climb the hill behind campus and you see the roofs of Songcheon-dong and Andong beyond. The school bird is the crane, so now and then someone tries standing on one leg up here."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "국립경국대 학교 나무는 무엇일까요?",
+    "o": [
+     "소나무",
+     "느티나무",
+     "은행나무"
+    ],
+    "a": 2,
+    "en": {
+     "q": "What is Gyeongkuk's school tree?",
+     "o": [
+      "Pine",
+      "Zelkova",
+      "Ginkgo"
+     ]
+    }
+   },
+   "en": {
+    "n": "Ginkgo Yellow, Sky Blue",
+    "intro": "The school tree is the ginkgo and the colors are yellow and blue. In autumn, campus turns school colors all on its own. Walk the spots made for resting."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "leaf",
+   "icon": "🍁",
+   "n": "노란 은행잎",
+   "d": "학교 나무 은행나무 잎. 학교 색 노랑 그대로다.",
+   "at": {
+    "spot": "lawn"
+   },
+   "en": {
+    "n": "Yellow ginkgo leaf",
+    "d": "A leaf from the school tree, in the school's own yellow."
+   }
+  },
+  {
+   "id": "crane",
+   "icon": "🪶",
+   "n": "학 깃털",
+   "d": "학교 새 학의 하얀 깃털. 줍는 순간 자세가 곧아진다.",
+   "at": {
+    "spot": "hill"
+   },
+   "en": {
+    "n": "Crane feather",
+    "d": "A white feather from the school bird. Your posture straightens the moment you pick it up."
+   }
+  },
+  {
+   "id": "sandal",
+   "icon": "🩴",
+   "n": "미투리 모형",
+   "d": "머리카락으로 삼은 미투리를 본뜬 작은 모형. 진짜는 박물관 안에 있다.",
+   "at": {
+    "near": "^박물관$"
+   },
+   "en": {
+    "n": "Hair sandal replica",
+    "d": "A small model of the sandals woven from hair. The real ones are in the museum."
+   }
+  },
+  {
+   "id": "letter",
+   "icon": "✉️",
+   "n": "한글 편지 엽서",
+   "d": "박물관 대표 유물인 부부의 한글 편지를 담은 엽서.",
+   "at": {
+    "near": "^박물관$"
+   },
+   "en": {
+    "n": "Hangeul letter postcard",
+    "d": "A postcard of the couple's Hangeul letter, one of the museum's treasures."
+   }
+  },
+  {
+   "id": "lionpaw",
+   "icon": "🦁",
+   "n": "돌사자 발자국",
+   "d": "야외 전시장 돌사자 앞에 찍힌 발자국. 밤에 산책이라도 다녀온 걸까.",
+   "at": {
+    "near": "^박물관 야외전시실$"
+   },
+   "en": {
+    "n": "Stone lion pawprint",
+    "d": "Pawprints in front of the outdoor stone lion. Did it go for a walk last night?"
+   }
+  },
+  {
+   "id": "brush",
+   "icon": "🖌️",
+   "n": "서원 붓",
+   "d": "역동서원 마루에 놓인 붓 한 자루. 450년 넘은 서원의 기운이 묻어 있다.",
+   "at": {
+    "spot": "seowon"
+   },
+   "en": {
+    "n": "Seowon brush",
+    "d": "A brush left on the floor of Yeokdong Seowon, carrying the air of a 450 year old academy."
+   }
+  },
+  {
+   "id": "anusticker",
+   "icon": "🎎",
+   "n": "아누와 아리 스티커",
+   "d": "옛 마스코트 아누와 아리가 나란히 웃는 스티커.",
+   "at": {
+    "spot": "plaza"
+   },
+   "en": {
+    "n": "Anu and Ari sticker",
+    "d": "A sticker of the old mascots Anu and Ari smiling side by side."
+   }
+  },
+  {
+   "id": "mic",
+   "icon": "🎤",
+   "n": "대학가요제 마이크",
+   "d": "2011년 대학가요제가 생중계된 무대에서 굴러 나온 마이크.",
+   "at": {
+    "near": "^솔뫼문화관$"
+   },
+   "en": {
+    "n": "Song festival mic",
+    "d": "A microphone that rolled off the stage where the 2011 university song festival aired live."
+   }
+  },
+  {
+   "id": "oasis",
+   "icon": "💧",
+   "n": "오아시스 팔찌",
+   "d": "5월 대동제 '오아시스' 입장 팔찌. 축제를 봄으로 옮긴 첫해의 기념품.",
+   "at": {
+    "area": "^대운동장$",
+    "poi": "^대운동장$",
+    "spot": "field"
+   },
+   "en": {
+    "n": "Oasis wristband",
+    "d": "A wristband from the May 'Oasis' festival, the first year it moved to spring."
+   }
+  },
+  {
+   "id": "flag",
+   "icon": "🚩",
+   "n": "새 상징 깃발",
+   "d": "네모 틀, 열린 문, 펼친 책을 겹친 경국대 새 상징이 그려진 파란 깃발.",
+   "at": {
+    "near": "^대학본관$"
+   },
+   "en": {
+    "n": "New emblem flag",
+    "d": "A blue flag with Gyeongkuk's new emblem: a square frame, an open door and an open book."
+   }
+  },
+  {
+   "id": "garam",
+   "icon": "🌊",
+   "n": "가람 물방울",
+   "d": "강을 뜻하는 순우리말 기숙사 가람관 앞에서 반짝이는 물방울 하나.",
+   "at": {
+    "near": "^가람관"
+   },
+   "en": {
+    "n": "Garam droplet",
+    "d": "A droplet glinting outside Garam Hall, named with the native word for river."
+   }
+  }
+ ]
+}
