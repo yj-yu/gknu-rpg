@@ -503,5 +503,20 @@
     ]
    }
   }
- ]
+ ],
+ "clubs": [
+ null,
+ null,
+ null,
+ null,
+ {
+  "n": "곤충 동아리 Entomophil",
+  "d": "캠퍼스 풀숲에서 모은 곤충을 정리해 '고타야 곤충전시회'를 열었다. 돋보기를 빌려 가도 된다.",
+  "en": {
+   "n": "Entomophil insect club",
+   "d": "They sort insects found in the campus grass and once held the Gotaya insect exhibition. You may borrow a magnifier."
+  }
+ },
+ null
+]
 }
