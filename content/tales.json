@@ -237,8 +237,10 @@
    },
    "en": {
     "n": "Yellow ginkgo leaf",
-    "d": "A leaf from the school tree, in the school's own yellow."
-   }
+    "d": "A leaf from the school tree, in the school's own yellow.",
+    "h": "A lawn that turns as yellow as the school color"
+   },
+   "h": "학교 색처럼 노랗게 물드는 풀밭"
   },
   {
    "id": "crane",
@@ -250,8 +252,10 @@
    },
    "en": {
     "n": "Crane feather",
-    "d": "A white feather from the school bird. Your posture straightens the moment you pick it up."
-   }
+    "d": "A white feather from the school bird. Your posture straightens the moment you pick it up.",
+    "h": "The hill that looks down on the town's rooftops"
+   },
+   "h": "시내 지붕이 내려다보이는 언덕"
   },
   {
    "id": "sandal",
@@ -263,8 +267,10 @@
    },
    "en": {
     "n": "Hair sandal replica",
-    "d": "A small model of the sandals woven from hair. The real ones are in the museum."
-   }
+    "d": "A small model of the sandals woven from hair. The real ones are in the museum.",
+    "h": "The exhibit hall where shoes woven from hair rest"
+   },
+   "h": "머리카락으로 삼은 신이 잠든 전시관"
   },
   {
    "id": "letter",
@@ -276,8 +282,10 @@
    },
    "en": {
     "n": "Hangeul letter postcard",
-    "d": "A postcard of the couple's Hangeul letter, one of the museum's treasures."
-   }
+    "d": "A postcard of the couple's Hangeul letter, one of the museum's treasures.",
+    "h": "The exhibit hall holding an old letter in Hangeul"
+   },
+   "h": "오래된 한글 편지를 품은 전시관"
   },
   {
    "id": "lionpaw",
@@ -289,8 +297,10 @@
    },
    "en": {
     "n": "Stone lion pawprint",
-    "d": "Pawprints in front of the outdoor stone lion. Did it go for a walk last night?"
-   }
+    "d": "Pawprints in front of the outdoor stone lion. Did it go for a walk last night?",
+    "h": "The outdoor exhibit guarded by stone lions"
+   },
+   "h": "돌사자가 지키는 바깥 전시장"
   },
   {
    "id": "brush",
@@ -302,8 +312,10 @@
    },
    "en": {
     "n": "Seowon brush",
-    "d": "A brush left on the floor of Yeokdong Seowon, carrying the air of a 450 year old academy."
-   }
+    "d": "A brush left on the floor of Yeokdong Seowon, carrying the air of a 450 year old academy.",
+    "h": "The porch of an old school of learning built in 1567"
+   },
+   "h": "1567년에 세운 옛 배움터 마루"
   },
   {
    "id": "anusticker",
@@ -315,8 +327,10 @@
    },
    "en": {
     "n": "Anu and Ari sticker",
-    "d": "A sticker of the old mascots Anu and Ari smiling side by side."
-   }
+    "d": "A sticker of the old mascots Anu and Ari smiling side by side.",
+    "h": "The plaza where a pair of mascots played"
+   },
+   "h": "짝꿍 마스코트가 뛰놀던 광장"
   },
   {
    "id": "mic",
@@ -328,8 +342,10 @@
    },
    "en": {
     "n": "Song festival mic",
-    "d": "A microphone that rolled off the stage where the 2011 university song festival aired live."
-   }
+    "d": "A microphone that rolled off the stage where the 2011 university song festival aired live.",
+    "h": "The pine-named hall where a song contest went out live"
+   },
+   "h": "가요제가 생중계된 소나무 이름 공연장"
   },
   {
    "id": "oasis",
@@ -343,8 +359,10 @@
    },
    "en": {
     "n": "Oasis wristband",
-    "d": "A wristband from the May 'Oasis' festival, the first year it moved to spring."
-   }
+    "d": "A wristband from the May 'Oasis' festival, the first year it moved to spring.",
+    "h": "The field a spring festival half filled"
+   },
+   "h": "봄 축제가 운동장 절반을 채운 곳"
   },
   {
    "id": "flag",
@@ -356,8 +374,10 @@
    },
    "en": {
     "n": "New emblem flag",
-    "d": "A blue flag with Gyeongkuk's new emblem: a square frame, an open door and an open book."
-   }
+    "d": "A blue flag with Gyeongkuk's new emblem: a square frame, an open door and an open book.",
+    "h": "Outside the main hall where the new name's flag flies"
+   },
+   "h": "새 이름 깃발이 펄럭이는 본관 앞"
   },
   {
    "id": "garam",
@@ -369,8 +389,10 @@
    },
    "en": {
     "n": "Garam droplet",
-    "d": "A droplet glinting outside Garam Hall, named with the native word for river."
-   }
+    "d": "A droplet glinting outside Garam Hall, named with the native word for river.",
+    "h": "Outside the dorm whose name is a native word for river"
+   },
+   "h": "강을 뜻하는 순우리말 기숙사 앞"
   }
  ],
  "folks": [
@@ -398,8 +420,10 @@
      "An old school with a new school next door. You won't find better neighbors.",
      "There's a brush lying on the floor. Take it, the seowon won't mind.",
      "Walk on to the museum, slowly. Four hundred years goes by quicker than you'd think."
-    ]
-   }
+    ],
+    "after": ["You walked all the way to the main hall. Starting at the seowon and ending at the new school's office, that's 400 years in one loop.", "Come back in autumn. When ginkgo leaves settle in the seowon yard, the porch turns gold."]
+   },
+   "after": ["본관까지 다 걸었구먼. 서원에서 시작해 새 학교 본부로 끝나니 400년을 한 바퀴 돈 셈이오.", "가을에 다시 와요. 서원 마당에 은행잎이 내려앉으면 마루가 노랗게 물들어요."]
   },
   {
    "id": "anusuit",
@@ -423,8 +447,10 @@
      "Hi! I'm Anu. My partner Ari's suit is in the wash today, so it's just me.",
      "During the Mask Dance Festival we played hide and seek at Woryeonggyo. We hid pretty well, too.",
      "There's a sticker of the two of us smiling somewhere on this plaza. Find it and it's yours."
-    ]
-   }
+    ],
+    "after": ["Back from Solmoe Hall? On that stage I can hear the applause even inside the costume.", "Next time I'll come out with Ari. A photo isn't complete without both of us."]
+   },
+   "after": ["솔뫼문화관까지 갔다 왔어? 거기 무대에 서면 탈 속에서도 박수 소리가 들려.", "다음엔 아리랑 같이 나올게. 둘이 있어야 사진이 완성되거든."]
   },
   {
    "id": "festcrew",
@@ -500,8 +526,10 @@
      "The school bird is the crane, so people sometimes stand on one leg up here. I've tried it too.",
      "There's a white feather lying nearby. Pick it up and your posture might straighten.",
      "In autumn the path down is covered in yellow ginkgo leaves. The school colors are yellow and blue."
-    ]
-   }
+    ],
+    "after": ["Did you make it up to the view? Near sunset, the sky over the Nakdonggang turns red first.", "The school colors are yellow and blue. Stand here on an autumn afternoon and the ginkgo leaves and sky show you both."]
+   },
+   "after": ["전망까지 다녀왔어요? 해 질 무렵엔 낙동강 쪽 하늘이 먼저 붉어져요.", "학교 색이 노랑이랑 파랑이잖아요. 가을 오후 여기 서면 은행잎이랑 하늘로 그 두 색이 다 보여요."]
   }
  ],
  "clubs": [

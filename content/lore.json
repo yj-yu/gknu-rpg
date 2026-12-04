@@ -35,5 +35,22 @@
   {"id": "ginkgo", "months": [10, 11], "icon": "🍂", "t": "은행잎 물드는 계절", "en": "Ginkgo leaves turn gold", "hint": "중앙도서관 창가에서 은행잎 내려다보기", "hintEn": "Look down at the ginkgo leaves from a Central Library window", "rx": "중앙도서관", "xp": 50, "say": "학교 나무가 은행나무라 가을엔 캠퍼스가 학교 색 노랑으로 바뀌어요.", "sayEn": "The school tree is the ginkgo, so in autumn campus turns the school's own yellow."},
   {"id": "winter", "months": [12, 1], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "체육관에서 새해 운동 시작하기", "hintEn": "Start a New Year workout at the gym", "rx": "체육관", "xp": 40, "say": "방학엔 체육관이 덜 붐벼요. 새해 결심 지키기 딱 좋은데 문제는 저예요.", "sayEn": "The gym is quieter over break. Perfect for New Year resolutions. The weak link is me."},
   {"id": "grad", "months": [2], "icon": "🎓", "t": "졸업 시즌", "en": "Graduation season", "hint": "대학본관 앞에서 졸업 축하하기", "hintEn": "Congratulate the graduates in front of the main administration building", "rx": "대학본관", "xp": 60, "say": "4년제가 되고 첫 학위수여식도 2월이었대요. 그때 241명이 학위를 받았고요.", "sayEn": "The first degree ceremony as a four-year university was also in February. 241 people graduated."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "역동서원 마루에 앉아 있으면 오늘 고민이 400년쯤 가벼워진다.", "en": "Sit on the Yeokdong Seowon porch and today's worries feel about 400 years lighter."},
+   {"t": "학처럼 허리를 곧게 펴면 오후 수업이 덜 졸리다.", "en": "Straighten up like a crane and the afternoon lecture feels less sleepy."},
+   {"t": "학생회관 점심 줄이 오늘은 문밖까지 가지 않는다.", "en": "The Student Center lunch line doesn't reach out the door today."},
+   {"t": "뒷산에 오르면 안동 시내 지붕이 한눈에 들어온다.", "en": "Climb the hill out back and all of Andong's rooftops come into view."},
+   {"t": "월영교 쪽 저녁 바람이 선선하다. 산책 약속은 강가로.", "en": "The evening breeze by Woryeonggyo Bridge is cool. Make your walk a riverside one."},
+   {"t": "안동 찜닭 한 그릇이 오늘 하루를 든든하게 받쳐 준다.", "en": "A bowl of Andong jjimdak keeps you going all day."}
+  ],
+  "items": [
+   {"i": "🍂", "n": "노란 은행잎", "en": {"n": "Golden ginkgo leaf"}},
+   {"i": "🪶", "n": "학 깃털", "en": {"n": "Crane feather"}},
+   {"i": "🎭", "n": "하회탈 열쇠고리", "en": {"n": "Hahoe mask keyring"}},
+   {"i": "🖌️", "n": "서원 붓", "en": {"n": "Seowon brush"}},
+   {"i": "🍗", "n": "안동 찜닭 쿠폰", "en": {"n": "Andong jjimdak coupon"}}
+  ]
+ }
 }
