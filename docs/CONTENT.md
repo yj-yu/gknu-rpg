@@ -45,3 +45,10 @@
 | 경북도립대 28년 역사와 동문 약 1만 명, 예천캠퍼스 건물과 땅은 경상북도 소유(무상 사용, 관리 위탁) | 매일신문 2025-01-22 https://www.imaeil.com/page/view/2025012211100659409 |
 
 lore.json에 더한 near 대사 14개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.
+
+## 고타야 창작 탐사 (2026-12-05)
+- `gotayaBioWalk`, `gotayaFieldCard`, `gotayaSurveyStudent`: 실제 학과 프로그램에서 영감을 얻은 가상 캠퍼스 탐사, 관찰 카드, NPC다. 실제 프로그램의 장소나 일정 재현이 아니며 실제 생물 채집, 시설 출입, 실험은 하지 않는다. 세 카드의 관찰 번호 중복을 판별하는 퀴즈를 추가했다.
+- 식물의학과의 바이오블리츠와 고타야 곤충전시회: https://pmed.gknu.ac.kr/module/bbs/list.php?mid=%2Flife%2Fgotaya
+- 식물의학과 소개 및 지역교육문화복합관 위치: https://pmed.gknu.ac.kr/department/introduce
+- 게임 경유지: 기존 campus.json의 캠퍼스 내 건물 세 곳. 기존 이야기, 지도, 엔진 및 세이브 키를 변경하지 않았다.
+- 검증: JSON 파싱, 기존 항목 일치, 고유 ID, NPC 참조, 정규식 위치, 한영 대사 및 퀴즈 보기 검사. 실제 브라우저 플레이는 미검증.

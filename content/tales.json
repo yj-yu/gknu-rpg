@@ -298,6 +298,69 @@
     "n": "Andong Stories, Tomorrow's Records",
     "intro": "A fictional student festival project. Gyeongkuk's Folklore Institute studies folklore and community culture in Andong and Gyeongbuk. Walk to four places and prepare readable record cards for an imaginary exhibit."
    }
+  },
+  {
+   "id": "gotayaBioWalk",
+   "icon": "🦋",
+   "n": "고타야, 사라진 관찰 번호",
+   "intro": "경국대 식물의학과의 실제 생물다양성 탐사 프로그램과 고타야 곤충전시회에서 착안한 창작 캠퍼스 탐사다. 가상 관찰 카드 세 장 중 두 장은 같은 생물의 기록이다. 무엇을 세어야 할지 찾아보자.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^지역교육문화복합관$"
+     },
+     "n": "지역교육문화복합관",
+     "t": "가상 탐사 카드 A: 잎을 찾은 작은 나비 한 마리. 카드 번호 01과 관찰 시각 10:00이 적혀 있다. 실제 생물은 잡지 않고 멀리서 관찰하는 설정이다.",
+     "en": {
+      "n": "Regional Education and Culture Complex",
+      "t": "Fictional survey card A: a small butterfly by a leaf, observation ID 01 at 10:00. In this imaginary survey, observe wildlife from a distance without catching it."
+     }
+    },
+    {
+     "at": {
+      "near": "^스마트농장$"
+     },
+     "n": "스마트농장",
+     "t": "가상 카드 B: 카드 A의 나비를 다른 각도에서 본 그림이다. 관찰 번호는 똑같이 01이다. 울타리 밖 탐사 지점에서 기록만 비교한다. 그림이 두 장이라고 생물이 두 마리는 아니다!",
+     "en": {
+      "n": "Smart Farm",
+      "t": "Fictional card B shows the same butterfly from another angle, with the same observation ID 01. Compare the records from outside the farm fence. Two drawings do not mean two individuals!"
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "가상 카드 C: 꽃에 앉은 벌 한 마리, 관찰 번호 02. 전시 설명판에 카드 수와 서로 다른 관찰 번호 수를 구분해 적어 보자. 종류를 확정할 수 없는 생물에는 추측 대신 미확인 표시를 남긴다.",
+     "en": {
+      "n": "Central Library",
+      "t": "Fictional card C: a bee on a flower, observation ID 02. On your exhibit label, distinguish the number of cards from the number of distinct observation IDs. Mark uncertain identifications as unknown instead of guessing."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "관찰 카드 A와 B는 번호 01, C는 번호 02다. 서로 다른 관찰 번호는 몇 개일까?",
+    "o": [
+     "1개",
+     "2개",
+     "3개"
+    ],
+    "a": 1,
+    "en": {
+     "q": "Cards A and B have ID 01, and C has ID 02. How many distinct observation IDs are there?",
+     "o": [
+      "One",
+      "Two",
+      "Three"
+     ]
+    }
+   },
+   "en": {
+    "n": "Gotaya: The Missing Observation Number",
+    "intro": "A fictional campus survey inspired by GKNU Plant Medicine's real biodiversity field survey and Gotaya insect exhibition. Two of three imaginary observation cards describe the same individual. Work out what to count."
+   }
   }
  ],
  "finds": [
@@ -482,6 +545,21 @@
     "d": "A fictional game card for separating sources from invented material. Not a real artifact or archival record.",
     "h": "Outside Humanities Hall, home of the Folklore Institute"
    }
+  },
+  {
+   "id": "gotayaFieldCard",
+   "icon": "🦋",
+   "n": "중복 관찰 카드",
+   "d": "가상의 나비 관찰 번호 01이 두 번 적힌 게임 수집품. 실제 표본이 아니며 생물을 채집하지 않는다.",
+   "at": {
+    "near": "^스마트농장$"
+   },
+   "h": "스마트농장 건물 바깥의 탐사 지점",
+   "en": {
+    "n": "Duplicate observation card",
+    "d": "A fictional game collectible showing butterfly observation ID 01 twice. Not a real specimen; no collecting wildlife.",
+    "h": "Survey point outside the Smart Farm building"
+   }
   }
  ],
  "folks": [
@@ -650,6 +728,39 @@
     "after": [
      "Your cards are ready! The next visitor can look up the sources too.",
      "Now everyone can read the stories at their own pace."
+    ]
+   }
+  },
+  {
+   "id": "gotayaSurveyStudent",
+   "icon": "🔍",
+   "n": "생물다양성 탐사 학생",
+   "role": "가상 고타야 전시를 준비하는 창작 NPC",
+   "at": {
+    "near": "^지역교육문화복합관$"
+   },
+   "trail": "gotayaBioWalk",
+   "find": "gotayaFieldCard",
+   "lines": [
+    "곤충 전시 준비 중인데 관찰 기록이 세 장, 번호는 두 개예요. 나비가 복사기를 쓴 건 아니겠죠?",
+    "실제 식물의학과에는 바이오블리츠와 고타야 곤충전시회 프로그램이 있어요. 우리 게임에서는 사진 대신 가상 기록 카드만 살펴봐요.",
+    "스마트농장 바깥에서 중복 번호를 찾고 도서관에서 수수께끼를 풀어 주세요."
+   ],
+   "after": [
+    "아하, 같은 관찰 번호는 한 번만 세는 거군요. 제 보고서도 이제 가벼워졌어요.",
+    "다음 산책에도 모르는 생물은 모른다고 적어 두려고요. 이름 맞히기보다 정확한 기록이 먼저니까요."
+   ],
+   "en": {
+    "n": "Biodiversity survey student",
+    "role": "Fictional NPC preparing an imaginary Gotaya exhibit",
+    "lines": [
+     "I have three observation cards but only two IDs. Surely the butterfly didn't use a photocopier?",
+     "The real Plant Medicine department runs BioBlitz and Gotaya insect exhibition programs. In our game, we only examine imaginary record cards.",
+     "Find the duplicate ID outside the Smart Farm and solve the puzzle at the library."
+    ],
+    "after": [
+     "Aha, count each observation ID just once. My report is lighter already.",
+     "On my next walk, I'll mark unknown organisms as unknown. Accurate records come before guessing names."
     ]
    }
   }
