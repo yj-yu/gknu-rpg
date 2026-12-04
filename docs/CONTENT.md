@@ -36,3 +36,12 @@
 - 2026년 11월 28일 제10회 학술제 개최 공고(문화콘텐츠 공모 포함): https://folklore.gknu.ac.kr/module/bbs/view.php?bdno=221&mid=%2Fcollege%2Fcollege_notice&rdno=173519
 - 탈춤의 2022년 유네스코 등재와 관객 참여: https://ich.unesco.org/en/RL/talchum-mask-dance-drama-in-the-republic-of-korea-01742
 - 건물 위치와 연구소 안내: https://www.gknu.ac.kr/main/module/campus/index.do?gubun=andong&menu_idx=626
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 2023년 글로컬대학 선정(2,150억 원), 예천캠퍼스 공공수요인재대학 5개 학과 116명, 1학년 2학기 학과 선택 | 경북매일 https://kbmaeil.com/article/20260823500213 |
+| 경북도립대 28년 역사와 동문 약 1만 명, 예천캠퍼스 건물과 땅은 경상북도 소유(무상 사용, 관리 위탁) | 매일신문 2025-01-22 https://www.imaeil.com/page/view/2025012211100659409 |
+
+lore.json에 더한 near 대사 14개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.

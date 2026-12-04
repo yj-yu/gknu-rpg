@@ -14,7 +14,11 @@
   {"t": "시험 기간엔 도서관 불이 늦게까지 켜져 있어요. 저도 그 불빛 중 하나예요.", "en": "During exams the library lights stay on late. I'm one of those lights."},
   {"t": "교훈이 진리, 성실, 창조래요. 오늘은 성실 쪽만 겨우 챙겼어요.", "en": "The motto is Truth, Sincerity, Creativity. Today I barely managed sincerity."},
   {"t": "정문 쪽 버스 시간은 외워 두는 게 좋아요. 놓치면 한참 기다려요.", "en": "Memorize the bus times near the main gate. Miss one and you'll wait a while."},
-  {"t": "여름엔 꽤 더운 편이에요. 그늘 찾아 건물 사이로 지그재그로 걸어요.", "en": "Summers get hot here. I zigzag between buildings chasing shade."}
+  {"t": "여름엔 꽤 더운 편이에요. 그늘 찾아 건물 사이로 지그재그로 걸어요.", "en": "Summers get hot here. I zigzag between buildings chasing shade."},
+  {"t": "예천캠퍼스 친구는 1학년 2학기에 학과를 고른대요. 저는 점심 메뉴도 못 고르는데요.", "en": "My friend at the Yecheon campus picks a major in the second semester. I can't even pick lunch."},
+  {"t": "안동 하면 찜닭이죠. 시험 끝나면 구시장 가자는 말이 꼭 나와요.", "en": "Andong means jjimdak. After exams someone always suggests the old market."},
+  {"t": "겨울 아침엔 강 쪽 안개가 학교까지 올라와요. 목도리는 꼭 챙기세요.", "en": "On winter mornings the river fog drifts up to campus. Don't forget a scarf."},
+  {"t": "두 학교가 합쳐졌으니 동문 모임도 두 배로 커졌어요. 명함도 두 배로 받아요.", "en": "Two schools merged, so the alumni network doubled. So did the business cards."}
  ],
  "near": [
   {"rx": "^박물관$|박물관 야외", "t": "박물관 야외 전시장에 돌사자가 있어요. 밤에 보면 조금 무서워요.", "en": "There are stone lions in the museum's outdoor exhibit. A bit spooky at night."},
@@ -23,7 +27,21 @@
   {"rx": "가람관|솔뫼관|솔빛관", "t": "기숙사 이름이 다 솔, 가람처럼 순우리말이에요. 부르기 좋아요.", "en": "The dorm names come from native Korean words like pine and river. Nice to say out loud."},
   {"rx": "대학본관", "t": "대학본관이에요. 서류 낼 일 있으면 여기부터 찾으면 돼요.", "en": "That's the Main Administration Building. Start here if you have paperwork."},
   {"rx": "학생회관", "t": "학생회관은 점심때 제일 붐벼요. 줄 서면서 친구 다 만나요.", "en": "The Student Center is busiest at lunch. You run into everyone in line."},
-  {"rx": "국제교류관", "t": "국제교류관 쪽에선 여러 나라 말이 섞여 들려요. 듣는 재미가 있어요.", "en": "Around the International Exchange Center you hear a mix of languages. Fun to listen to."}
+  {"rx": "국제교류관", "t": "국제교류관 쪽에선 여러 나라 말이 섞여 들려요. 듣는 재미가 있어요.", "en": "Around the International Exchange Center you hear a mix of languages. Fun to listen to."},
+  {"rx": "공학[123]호관", "t": "공학관 실습실 불은 마감 전날이 제일 밝아요.", "en": "The engineering lab lights burn brightest the night before a deadline."},
+  {"rx": "사범학관", "t": "사범학관 복도에선 모의 수업 연습하는 목소리가 들려요. 다들 벌써 선생님 같아요.", "en": "In the education building you hear people rehearsing mock lessons. They already sound like teachers."},
+  {"rx": "인문학관", "t": "인문학관 강의실에선 옛 문헌 한 줄을 두고 한 시간씩 토론하기도 해요.", "en": "In the humanities building a single line of an old text can spark an hour of debate."},
+  {"rx": "음악학관", "t": "음악학관 앞을 지나면 창문 너머로 연습 소리가 겹쳐 들려요.", "en": "Walking past the music building, practice sessions overlap through the windows."},
+  {"rx": "미술학관|미술대학 야외", "t": "미술대학 야외 전시장 작품은 계절 따라 그림자가 달라져서 볼 때마다 새로워요.", "en": "The shadows on the art college's outdoor pieces shift with the seasons, so they look new every time."},
+  {"rx": "간호대학", "t": "간호대학 실습실엔 붕대 감기 연습한 흔적이 남아 있어요. 손이 정말 빨라요.", "en": "The nursing practice room shows traces of bandaging drills. Their hands are seriously fast."},
+  {"rx": "자연,생명과학", "t": "생명과학관 실험 끝나면 시약 냄새가 옷에 배어 있어요.", "en": "After a life science lab, the smell of reagents clings to my clothes."},
+  {"rx": "스포츠센터|^체육관$", "t": "스포츠센터에서 땀 한 번 빼고 나면 저녁 공부가 잘 돼요.", "en": "After a workout at the sports center, evening study goes better."},
+  {"rx": "양궁장", "t": "양궁장 근처에선 다들 조용히 걸어요. 활 쏘는 소리가 의외로 멋있어요.", "en": "Near the archery range everyone walks quietly. The sound of the bowstring is cooler than you'd think."},
+  {"rx": "대운동장", "t": "대동제 무대가 서면 대운동장이 한밤의 오아시스가 돼요.", "en": "When the festival stage goes up, the main field turns into a midnight oasis."},
+  {"rx": "은곡서당", "t": "서당 마루에 앉아 있으면 시험 범위도 조금은 고전처럼 느껴져요.", "en": "Sitting on the study hall's wooden floor, even exam material feels a bit like a classic."},
+  {"rx": "교직원 식당", "t": "점심때 교직원 식당 쪽 반찬 냄새가 바람 타고 와요.", "en": "At lunchtime the smell of side dishes drifts over from the staff cafeteria."},
+  {"rx": "스마트농장", "t": "스마트농장 화면엔 온도랑 습도가 계속 바뀌어요. 식물이 저보다 관리 잘 받아요.", "en": "The smart farm screens keep updating temperature and humidity. The plants are better looked after than I am."},
+  {"rx": "반변천", "t": "반변천 둑길은 해 질 녘에 걷기 좋아요. 물소리 들으면 과제도 잠깐 잊어요.", "en": "The Banbyeoncheon embankment is great at sunset. The water sound makes me forget my homework for a bit."}
  ],
  "seasons": [
   {"id": "start", "months": [3], "icon": "🌱", "t": "봄 학기 시작", "en": "Spring semester begins", "hint": "강의실 위치 미리 찾아 두기", "hintEn": "Find your classrooms ahead of time", "kind": "lecture", "xp": 50, "say": "첫 주엔 강의실 찾다가 늦는 게 흔한 일이에요. 저도 지도부터 켰어요.", "sayEn": "Being late in week one because you couldn't find the room is normal. I opened the map too."},
