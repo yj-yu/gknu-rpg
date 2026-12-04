@@ -508,7 +508,14 @@
  null,
  null,
  null,
- null,
+ {
+  "n": "바둑 동아리 하얀돌까만돌",
+  "d": "문화 분과 동아리. 흰 돌 검은 돌 놓는 소리만 들리는 조용한 천막이다.",
+  "en": {
+   "n": "White Stone Black Stone club",
+   "d": "A club from the culture division. The only sound in this quiet tent is stones clicking onto the board."
+  }
+ },
  {
   "n": "곤충 동아리 Entomophil",
   "d": "캠퍼스 풀숲에서 모은 곤충을 정리해 '고타야 곤충전시회'를 열었다. 돋보기를 빌려 가도 된다.",

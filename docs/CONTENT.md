@@ -28,3 +28,4 @@
 | --- | --- |
 | 머리카락 미투리와 부부의 한글 편지(대표 유물, 해외 방송 소개), 석사자 1985년 경북 문화재자료, 2006년 도서관 신축 | 한국민족문화대백과 「국립경국대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069388 |
 | 2024년 대동제 5월로 옮긴 이유, 부제 '오아시스', 대운동장 | 경국대 학보 http://news.gknu.ac.kr/news/articleView.html?idxno=1455 |
+- 동아리: https://www.gknu.ac.kr/main/html.do?menu_idx=188
