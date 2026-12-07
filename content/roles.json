@@ -301,6 +301,65 @@
      "spot": "field"
     }
    ]
+  },
+  {
+   "id": "andongStartupCrew",
+   "icon": "💡",
+   "n": "안동 로컬 창업팀",
+   "d": "실제 2026년 지역특화 창업 경진대회 공고에서 착안한 가상의 학생 팀 프로젝트.",
+   "color": "#217b67",
+   "xp": 180,
+   "en": {
+    "n": "Andong Local Startup Crew",
+    "d": "A fictional student team project inspired by the real 2026 regional startup contest announcement."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 창업 아이디어 수첩 받기",
+     "say": "오늘은 안동의 농산물을 소개하는 작은 가상 서비스의 기획자다. 첫 목표는 멋진 로고보다 해결할 문제를 찾는 것.",
+     "en": {
+      "t": "Pick up an idea notebook at the main gate",
+      "say": "Today you design a fictional service introducing Andong farm produce. Start with a problem, not a fancy logo."
+     }
+    },
+    {
+     "b": "중앙도서관",
+     "t": "도서관에서 이용자 질문 정리(E)",
+     "say": "지역 농산물의 이름과 계절을 쉽게 찾을 수 있으면 좋겠다는 의견을 가상의 설문지에 적었다.",
+     "en": {
+      "t": "Draft user questions at the library (E)",
+      "say": "Your fictional survey suggests making local produce names and seasons easier to find."
+     }
+    },
+    {
+     "b": "공학2호관",
+     "t": "공학2호관에서 모의 화면 만들기(E)",
+     "say": "팀원이 그린 화면에는 버튼이 열두 개나 있다. 우선 검색, 계절, 소개 세 개만 남기기로 했다.",
+     "en": {
+      "t": "Sketch a prototype at Engineering Hall 2 (E)",
+      "say": "Your teammate drew twelve buttons. Keep just search, seasons and descriptions for now."
+     }
+    },
+    {
+     "b": "지역산학협력관",
+     "t": "지역산학협력관에서 피드백 받기(E)",
+     "say": "가상의 멘토가 실제 농가의 동의 없이 자료를 쓰지 말자고 조언한다. 예시 데이터만 쓰기로 한다.",
+     "en": {
+      "t": "Gather feedback at the Regional Industry Cooperation Hall (E)",
+      "say": "An imaginary mentor advises against using growers' data without consent. Stick to sample data."
+     }
+    },
+    {
+     "b": "사회학관",
+     "t": "사회학관에서 모의 발표하기(E)",
+     "say": "발표는 짧았고 질문은 길었다. 사용자가 실제로 필요로 하는 기능을 다시 적으며 프로젝트를 마친다.",
+     "en": {
+      "t": "Give a mock pitch at Social Sciences Hall (E)",
+      "say": "The pitch was short; the questions were long. Finish by revisiting what users actually need."
+     }
+    }
+   ]
   }
  ]
 }

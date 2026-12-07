@@ -48,11 +48,13 @@
  "overrides": {
   "중앙도서관": {
    "n": "중앙도서관",
-   "en": "Central Library"
+   "en": "Central Library",
+   "fl": 5
   },
   "국립경국대학교 중앙도서관": {
    "n": "중앙도서관",
-   "en": "Central Library"
+   "en": "Central Library",
+   "fl": 5
   },
   "고시원": {
    "n": "고시원",
@@ -64,19 +66,23 @@
   },
   "국제교류관": {
    "n": "국제교류관",
-   "en": "International Exchange Hall"
+   "en": "International Exchange Hall",
+   "fl": 5
   },
   "국립경국대학교 국제교류관": {
    "n": "국제교류관",
-   "en": "International Exchange Hall"
+   "en": "International Exchange Hall",
+   "fl": 5
   },
   "인문학관": {
    "n": "인문학관",
-   "en": "Humanities Hall"
+   "en": "Humanities Hall",
+   "fl": 3
   },
   "국립경국대학교 인문학관": {
    "n": "인문학관",
-   "en": "Humanities Hall"
+   "en": "Humanities Hall",
+   "fl": 3
   },
   "사범학관": {
    "n": "사범학관",
@@ -104,11 +110,13 @@
   },
   "학생회관": {
    "n": "학생회관",
-   "en": "Student Union"
+   "en": "Student Union",
+   "fl": 6
   },
   "국립경국대학교 학생회관": {
    "n": "학생회관",
-   "en": "Student Union"
+   "en": "Student Union",
+   "fl": 6
   },
   "교직원 식당": {
    "n": "교직원 식당",
@@ -137,27 +145,33 @@
   },
   "박물관": {
    "n": "박물관",
-   "en": "University Museum"
+   "en": "University Museum",
+   "fl": 5
   },
   "국립경국대학교 박물관": {
    "n": "박물관",
-   "en": "University Museum"
+   "en": "University Museum",
+   "fl": 5
   },
   "공학1호관": {
    "n": "공학1호관",
-   "en": "Engineering Hall 1"
+   "en": "Engineering Hall 1",
+   "fl": 5
   },
   "국립경국대학교 공학1호관": {
    "n": "공학1호관",
-   "en": "Engineering Hall 1"
+   "en": "Engineering Hall 1",
+   "fl": 5
   },
   "공학2호관": {
    "n": "공학2호관",
-   "en": "Engineering Hall 2"
+   "en": "Engineering Hall 2",
+   "fl": 7
   },
   "국립경국대학교 공학2호관": {
    "n": "공학2호관",
-   "en": "Engineering Hall 2"
+   "en": "Engineering Hall 2",
+   "fl": 7
   },
   "공학3호관": {
    "n": "공학3호관",
@@ -185,11 +199,13 @@
   },
   "솔뫼문화관": {
    "n": "솔뫼문화관",
-   "en": "Solmoe Culture Hall"
+   "en": "Solmoe Culture Hall",
+   "fl": 2
   },
   "국립경국대학교 솔뫼문화관": {
    "n": "솔뫼문화관",
-   "en": "Solmoe Culture Hall"
+   "en": "Solmoe Culture Hall",
+   "fl": 2
   },
   "어학원": {
    "n": "어학원",
@@ -225,11 +241,13 @@
   },
   "음악학관": {
    "n": "음악학관",
-   "en": "Music Hall"
+   "en": "Music Hall",
+   "fl": 3
   },
   "국립경국대학교 음악학관": {
    "n": "음악학관",
-   "en": "Music Hall"
+   "en": "Music Hall",
+   "fl": 3
   },
   "학군단": {
    "n": "학군단",
@@ -249,11 +267,13 @@
   },
   "가람관(여자기숙사)": {
    "n": "가람관(여자기숙사)",
-   "en": "Garam Hall (women's dormitory)"
+   "en": "Garam Hall (women's dormitory)",
+   "fl": 12
   },
   "국립경국대학교 가람관(여자기숙사)": {
    "n": "가람관(여자기숙사)",
-   "en": "Garam Hall (women's dormitory)"
+   "en": "Garam Hall (women's dormitory)",
+   "fl": 12
   },
   "미술대학 야외 전시장": {
    "n": "미술대학 야외 전시장",
@@ -266,11 +286,13 @@
   },
   "체육관": {
    "n": "체육관",
-   "en": "Gymnasium"
+   "en": "Gymnasium",
+   "fl": 2
   },
   "국립경국대학교 체육관": {
    "n": "체육관",
-   "en": "Gymnasium"
+   "en": "Gymnasium",
+   "fl": 2
   },
   "미술학관": {
    "n": "미술학관",
@@ -291,11 +313,13 @@
   },
   "지역산학협력관": {
    "n": "지역산학협력관",
-   "en": "Regional Industry Cooperation Hall"
+   "en": "Regional Industry Cooperation Hall",
+   "fl": 7
   },
   "국립경국대학교 지역산학협력관": {
    "n": "지역산학협력관",
-   "en": "Regional Industry Cooperation Hall"
+   "en": "Regional Industry Cooperation Hall",
+   "fl": 7
   },
   "파워플랜트": {
    "n": "파워플랜트",

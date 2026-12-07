@@ -52,3 +52,11 @@ lore.json에 더한 near 대사 14개와 talk 4개는 지어낸 분위기 문장
 - 식물의학과 소개 및 지역교육문화복합관 위치: https://pmed.gknu.ac.kr/department/introduce
 - 게임 경유지: 기존 campus.json의 캠퍼스 내 건물 세 곳. 기존 이야기, 지도, 엔진 및 세이브 키를 변경하지 않았다.
 - 검증: JSON 파싱, 기존 항목 일치, 고유 ID, NPC 참조, 정규식 위치, 한영 대사 및 퀴즈 보기 검사. 실제 브라우저 플레이는 미검증.
+
+## 2026-12-07 안동 로컬 창업팀과 건물 높이
+
+- 2026년 소방시설점검 과업지시서 별첨 1(3쪽), 지상 층수: https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01306357&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03 . 도서관 5, 공학1 5, 공학2 7, 국제교류 5, 가람관 12, 박물관 5, 솔뫼문화관 2, 음악 3, 인문 3, 지역산학협력 7, 학생회관 6, 체육관 2. 지상 층수만 적용, 높이는 기존 생성기 층수 공식(3.8m/층 + 1.2m) 추정. 복합동 전체의 단일 높이는 근사치이며 기존 OSM 외곽과 지형은 유지. 솔뫼관 여러 동과 파워플랜트의 높이는 개별 동 구분 또는 설비 높이 확인 전 보류.
+- 중앙도서관 1~5층 안내: https://www.gknu.ac.kr/main/html.do?menu_idx=238 ; 공식 캠퍼스 지도: https://www.gknu.ac.kr/global/html.do?menu_idx=45 ; 박물관 3~4층 전시실(전체 층수와 구분): https://museum.gknu.ac.kr/info/info1 .
+- 옛 안동대 공식 홍보책자 27쪽의 건물 사진 설명(2017년, 원본 페이지 이미지 접근 불가)을 참고한 근사 재질 분류: https://www.gknu.ac.kr/main/module/brochure/view.do?idx=4&pdf_type=KOR#page=27 . 도서관, 정보통신원 유리 계열, 본관, 미술학관, 생활과학관 벽돌 계열. 기존 절차적 아틀라스만 사용, 사진/텍스처 복제 없음. 현 외관과 출입구는 검증 필요.
+- 2026-10-02 대학 공식 창업 경진대회 공고: https://www.gknu.ac.kr/main/board/view.do?board_idx=231774&manage_idx=1&menu_idx=26 ; 별도 대학 모집 안내 https://www.bufs.ac.kr/bbs/board.php?bo_table=startup_board4&wr_id=1116 ; 대학내일 공모 안내 https://www.univ20.com/ContestCalendar/Detail/1959 . 11월 6일 사회학관 본선 예정, 농업/바이오/문화 분야 모집. 역할, 퀴즈, NPC 및 수집품은 창작이며 실제 개최 결과나 참가자 정보가 아니다.
+- 대학 개요 교차 확인: https://ko.wikipedia.org/wiki/국립경국대학교 ; 나무위키 원문 접속 실패. Mapillary와 OSM 원본 재조회 미완료.

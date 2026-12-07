@@ -361,6 +361,69 @@
     "n": "Gotaya: The Missing Observation Number",
     "intro": "A fictional campus survey inspired by GKNU Plant Medicine's real biodiversity field survey and Gotaya insect exhibition. Two of three imaginary observation cards describe the same individual. Work out what to count."
    }
+  },
+  {
+   "id": "andongStartupQuiz",
+   "icon": "📝",
+   "n": "작은 서비스의 첫 고객",
+   "intro": "가상의 로컬 창업팀이 세 가지 제안을 검토한다. 2026년 실제 공고는 농업, 바이오, 문화 분야를 모집했다. 게임에서는 가상의 아이디어만 평가한다.",
+   "xp": 85,
+   "steps": [
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "제안 A: 계절별 지역 농산물 소개 서비스. 사용자는 언제 무엇이 제철인지 알고 싶다.",
+     "en": {
+      "n": "Central Library",
+      "t": "Proposal A: a seasonal local produce guide. Users want to know what is in season."
+     }
+    },
+    {
+     "at": {
+      "near": "^공학2호관$"
+     },
+     "n": "공학2호관",
+     "t": "제안 B: 화면에 기능을 가능한 많이 넣는다. 실제 사용자 문제는 아직 정하지 않았다.",
+     "en": {
+      "n": "Engineering Hall 2",
+      "t": "Proposal B: add as many features as possible. No user problem has been identified."
+     }
+    },
+    {
+     "at": {
+      "near": "^사회학관$"
+     },
+     "n": "사회학관",
+     "t": "제안 C: 이용자 동의 없이 실제 설문 기록을 공개한다. 개인정보가 없는 예시 자료를 쓰는 편이 안전하다.",
+     "en": {
+      "n": "Social Sciences Hall",
+      "t": "Proposal C: publish real survey records without consent. Anonymous sample data is safer."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "첫 시제품으로 가장 적절한 제안은?",
+    "o": [
+     "A: 문제를 정하고 작은 안내 서비스 만들기",
+     "B: 이유 없이 기능 늘리기",
+     "C: 동의 없이 실제 기록 공개하기"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which is the best first prototype?",
+     "o": [
+      "A: define a problem and make a small guide",
+      "B: add features without a reason",
+      "C: publish records without consent"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Small Service's First Customer",
+    "intro": "A fictional local startup team weighs three proposals. The real 2026 call covered agriculture, bio and culture; the game evaluates imaginary ideas only."
+   }
   }
  ],
  "finds": [
@@ -560,6 +623,21 @@
     "d": "A fictional game collectible showing butterfly observation ID 01 twice. Not a real specimen; no collecting wildlife.",
     "h": "Survey point outside the Smart Farm building"
    }
+  },
+  {
+   "id": "andongPitchCard",
+   "icon": "🗒️",
+   "n": "모의 발표 카드",
+   "d": "가상의 지역 농산물 서비스 기획서. 실제 참가 신청서가 아니다.",
+   "at": {
+    "near": "^공학2호관$"
+   },
+   "h": "공학2호관 바깥",
+   "en": {
+    "n": "Mock pitch card",
+    "d": "A fictional local produce service brief, not an actual application.",
+    "h": "Outside Engineering Hall 2"
+   }
   }
  ],
  "folks": [
@@ -588,9 +666,15 @@
      "There's a brush lying on the floor. Take it, the seowon won't mind.",
      "Walk on to the museum, slowly. Four hundred years goes by quicker than you'd think."
     ],
-    "after": ["You walked all the way to the main hall. Starting at the seowon and ending at the new school's office, that's 400 years in one loop.", "Come back in autumn. When ginkgo leaves settle in the seowon yard, the porch turns gold."]
+    "after": [
+     "You walked all the way to the main hall. Starting at the seowon and ending at the new school's office, that's 400 years in one loop.",
+     "Come back in autumn. When ginkgo leaves settle in the seowon yard, the porch turns gold."
+    ]
    },
-   "after": ["본관까지 다 걸었구먼. 서원에서 시작해 새 학교 본부로 끝나니 400년을 한 바퀴 돈 셈이오.", "가을에 다시 와요. 서원 마당에 은행잎이 내려앉으면 마루가 노랗게 물들어요."]
+   "after": [
+    "본관까지 다 걸었구먼. 서원에서 시작해 새 학교 본부로 끝나니 400년을 한 바퀴 돈 셈이오.",
+    "가을에 다시 와요. 서원 마당에 은행잎이 내려앉으면 마루가 노랗게 물들어요."
+   ]
   },
   {
    "id": "anusuit",
@@ -615,9 +699,15 @@
      "During the Mask Dance Festival we played hide and seek at Woryeonggyo. We hid pretty well, too.",
      "There's a sticker of the two of us smiling somewhere on this plaza. Find it and it's yours."
     ],
-    "after": ["Back from Solmoe Hall? On that stage I can hear the applause even inside the costume.", "Next time I'll come out with Ari. A photo isn't complete without both of us."]
+    "after": [
+     "Back from Solmoe Hall? On that stage I can hear the applause even inside the costume.",
+     "Next time I'll come out with Ari. A photo isn't complete without both of us."
+    ]
    },
-   "after": ["솔뫼문화관까지 갔다 왔어? 거기 무대에 서면 탈 속에서도 박수 소리가 들려.", "다음엔 아리랑 같이 나올게. 둘이 있어야 사진이 완성되거든."]
+   "after": [
+    "솔뫼문화관까지 갔다 왔어? 거기 무대에 서면 탈 속에서도 박수 소리가 들려.",
+    "다음엔 아리랑 같이 나올게. 둘이 있어야 사진이 완성되거든."
+   ]
   },
   {
    "id": "festcrew",
@@ -694,9 +784,15 @@
      "There's a white feather lying nearby. Pick it up and your posture might straighten.",
      "In autumn the path down is covered in yellow ginkgo leaves. The school colors are yellow and blue."
     ],
-    "after": ["Did you make it up to the view? Near sunset, the sky over the Nakdonggang turns red first.", "The school colors are yellow and blue. Stand here on an autumn afternoon and the ginkgo leaves and sky show you both."]
+    "after": [
+     "Did you make it up to the view? Near sunset, the sky over the Nakdonggang turns red first.",
+     "The school colors are yellow and blue. Stand here on an autumn afternoon and the ginkgo leaves and sky show you both."
+    ]
    },
-   "after": ["전망까지 다녀왔어요? 해 질 무렵엔 낙동강 쪽 하늘이 먼저 붉어져요.", "학교 색이 노랑이랑 파랑이잖아요. 가을 오후 여기 서면 은행잎이랑 하늘로 그 두 색이 다 보여요."]
+   "after": [
+    "전망까지 다녀왔어요? 해 질 무렵엔 낙동강 쪽 하늘이 먼저 붉어져요.",
+    "학교 색이 노랑이랑 파랑이잖아요. 가을 오후 여기 서면 은행잎이랑 하늘로 그 두 색이 다 보여요."
+   ]
   },
   {
    "id": "folkfestivalstudent",
@@ -763,28 +859,61 @@
      "On my next walk, I'll mark unknown organisms as unknown. Accurate records come before guessing names."
     ]
    }
+  },
+  {
+   "id": "andongStartupStudent",
+   "icon": "💡",
+   "n": "로컬 창업 준비 학생",
+   "role": "가상의 지역특화 창업팀 기획자",
+   "at": {
+    "near": "^지역산학협력관$"
+   },
+   "trail": "andongStartupQuiz",
+   "find": "andongPitchCard",
+   "lines": [
+    "안동 농산물 안내 서비스를 만들고 있는데, 버튼부터 늘리다가 길을 잃었어요.",
+    "실제 지역특화 창업대회에서는 농업, 바이오, 문화 아이디어를 모집했어요. 우리 팀은 게임 속 가상 팀이에요.",
+    "공학2호관 바깥의 발표 카드를 찾고 사회학관에서 제안을 골라 주세요."
+   ],
+   "after": [
+    "기능이 줄었는데 설명은 더 쉬워졌어요. 사용자에게 먼저 물어봐야겠네요.",
+    "다음 발표는 세 장으로 끝내 볼게요. 네 번째 장은 질문을 위한 여백으로!"
+   ],
+   "en": {
+    "n": "Local startup student",
+    "role": "Fictional regional startup team planner",
+    "lines": [
+     "I'm making an Andong produce guide, but I got lost adding buttons.",
+     "The real contest invited ideas in agriculture, bio and culture. Our team is fictional.",
+     "Find the pitch card outside Engineering Hall 2 and choose a proposal at Social Sciences Hall."
+    ],
+    "after": [
+     "Fewer features, clearer explanation. I'll ask users first next time.",
+     "Next pitch: just three slides. Leave slide four for questions!"
+    ]
+   }
   }
  ],
  "clubs": [
- null,
- null,
- null,
- {
-  "n": "바둑 동아리 하얀돌까만돌",
-  "d": "문화 분과 동아리. 흰 돌 검은 돌 놓는 소리만 들리는 조용한 천막이다.",
-  "en": {
-   "n": "White Stone Black Stone club",
-   "d": "A club from the culture division. The only sound in this quiet tent is stones clicking onto the board."
-  }
- },
- {
-  "n": "곤충 동아리 Entomophil",
-  "d": "캠퍼스 풀숲에서 모은 곤충을 정리해 '고타야 곤충전시회'를 열었다. 돋보기를 빌려 가도 된다.",
-  "en": {
-   "n": "Entomophil insect club",
-   "d": "They sort insects found in the campus grass and once held the Gotaya insect exhibition. You may borrow a magnifier."
-  }
- },
- null
-]
+  null,
+  null,
+  null,
+  {
+   "n": "바둑 동아리 하얀돌까만돌",
+   "d": "문화 분과 동아리. 흰 돌 검은 돌 놓는 소리만 들리는 조용한 천막이다.",
+   "en": {
+    "n": "White Stone Black Stone club",
+    "d": "A club from the culture division. The only sound in this quiet tent is stones clicking onto the board."
+   }
+  },
+  {
+   "n": "곤충 동아리 Entomophil",
+   "d": "캠퍼스 풀숲에서 모은 곤충을 정리해 '고타야 곤충전시회'를 열었다. 돋보기를 빌려 가도 된다.",
+   "en": {
+    "n": "Entomophil insect club",
+    "d": "They sort insects found in the campus grass and once held the Gotaya insect exhibition. You may borrow a magnifier."
+   }
+  },
+  null
+ ]
 }
