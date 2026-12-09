@@ -58,3 +58,6 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 공용 캐릭터 승차 회귀 수정
+강원대의 검증판 41a1fe03에서 승차 관절 회전 누적 방지와 실제 GLB 회귀 검사를 선택 이식. 경국대 기존 남녀 GLB와 Three mixer로 이전 결함(repeat 0 drift 0.5366223274) 재현, 후보 7200 단언 및 JS 3개 구문 통과. 학교별 데이터/저장/멀티 유지. 경국대 자체 PC/mobile QA 및 Pages 결과는 별도 확인 필요.
